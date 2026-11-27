@@ -1,12 +1,11 @@
 import {notFound} from "next/navigation";
-import {previewEnabled,readMenu} from "../../../lib/menu-preview.mjs";
+import {readMenu} from "../../../lib/menu-preview.mjs";
 import Menu from "../Menu";
 
 export const dynamic = "force-dynamic";
 export const metadata = {title:"Eis-Taxi · Menüvorschau", robots:{index:false,follow:false}};
 
 export default async function Page({params}) {
-  if (!previewEnabled()) notFound();
   const menu = await readMenu();
   const segments = (await params).path ?? [];
   const [section,slug] = segments;

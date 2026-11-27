@@ -9,9 +9,9 @@ export function previewEnabled() {
 }
 
 export async function readMenu() {
-  if (!previewEnabled()) throw new Error("Menu preview unavailable");
-  const client = process.env.VERCEL_ENV === "production" ? sanity :
-    sanity.withConfig({perspective:"drafts", token:process.env.SANITY_MENU_PREVIEW_TOKEN});
+  const client = process.env.VERCEL_ENV !== "production" && process.env.SANITY_MENU_PREVIEW_TOKEN
+    ? sanity.withConfig({perspective:"drafts", token:process.env.SANITY_MENU_PREVIEW_TOKEN})
+    : sanity;
   const menu = await client.fetch(`{
     "collections": *[_type=="menuCollection" && _id match "eistaxi-2026-*"] | order(position asc){name,"slug":slug.current},
     "products": *[_type=="menuProduct" && _id match "eistaxi-2026-*"] | order(position asc){

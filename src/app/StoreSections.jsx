@@ -2,6 +2,7 @@
 import Link from "next/link";
 import {useState} from "react";
 import styles from "./MenuHome.module.css";
+import {legalNavigation} from "../lib/legal-navigation.mjs";
 const tastes = [
   ["desserts-01", "Sanft & süß", "#ffda84", "#34190c"],
   ["drinks-04", "Kaffee", "#513025", "#fff8eb"],
@@ -44,5 +45,10 @@ export function OrderFaq() {
 }
 export function StoreFooter() {
   return (<footer><div className="content foot"><Link className="logo" href="/">Eis-Taxi.</Link>
-      <Link href="/menue">Speisekarte</Link><Link href="/menue/warenkorb">Warenkorb</Link><small>Menüvorschau · Testbestellungen</small></div></footer>);
+      <Link href="/menue">Speisekarte</Link><Link href="/menue/warenkorb">Warenkorb</Link><small>Menüvorschau · Testbestellungen</small></div>
+      <nav className="content infoFooter" aria-label="Rechtliche Informationen">
+        {legalNavigation.map(({slug,title}) => <Link key={slug} href={`/${slug}`}>{title}</Link>)}
+        <Link href="/kontakt">Kontakt</Link>
+      </nav>
+    </footer>);
 }

@@ -11,7 +11,7 @@ import styles from "./MenuHome.module.css";
 
 const heroKeys = ["desserts-18", "desserts-27", "desserts-04", "desserts-17"];
 const picks = [
-  ["desserts-15", "Spaghetti Eis"], ["drinks-02", "Shakes & Getränke"],
+  ["desserts-15", "Spaghettieis"], ["drinks-02", "Shakes & Getränke"],
   ["extras-08", "Extras"], ["desserts-02", "Kinderbecher"],
 ];
 const euro = new Intl.NumberFormat("de-DE", {style:"currency", currency:"EUR"});
@@ -48,8 +48,8 @@ export default function MenuHome({products}) {
       <Link className="cartbtn" href="/menue/warenkorb">Warenkorb</Link></div></header>
     {hero && <HeroHover />}
     <main id="inhalt">
-      {hero && <section className={`hero ${styles.carousel}`} aria-label="Becher im Fokus" data-slide-direction={carousel.direction}>
-        <div className="intro"><div className="eyebrow"><span className="dash"/> Becher im Fokus</div>
+      {hero && <section className={`hero ${styles.carousel}`} aria-label="Eislieferservice Bonn" data-slide-direction={carousel.direction}>
+        <div className="intro"><div className="eyebrow"><span className="dash"/> Eislieferservice Bonn</div>
           <h1 className={`${styles.headline} ${styles.heroText}`}>
             {slides.map(product => <span key={product.key} aria-hidden={product !== hero}>{product.name}.</span>)}
           </h1>
@@ -65,9 +65,9 @@ export default function MenuHome({products}) {
             <button aria-label="Vorheriger Becher" onClick={()=>changeSlide(-1)}>←</button>
             <button aria-label="Nächster Becher" onClick={()=>changeSlide(1)}>→</button></div>}</div>
       </section>}
-      <a className="delivery" href="#lieferung">Lieferung in Norderstedt · Mindestbestellwert 14,00 € · Liefergebühr 2,00 €</a>
+      <a className="delivery" href="#lieferung">Geplante Lieferung in Bonn · Mindestbestellwert 14,00 € · Liefergebühr 2,00 €</a>
       <section className="catalog content" id="sorten">
-        <div className="cathead"><h2>Unsere Auswahl.</h2><div className="filters" aria-label="Auswahl filtern">
+        <div className="cathead"><h2>Unsere Eiswelt.</h2><div className="filters" aria-label="Auswahl filtern">
           {["Alle",...picks.filter(([key])=>byKey.has(key)).map(([,label])=>label)].map(label=><button key={label} aria-pressed={filter===label} onClick={()=>setFilter(label)}>{label}</button>)}</div></div>
         <div className="grid">{picks.filter(([,tag])=>filter==="Alle"||filter===tag).map(([key])=>{
           const p = byKey.get(key);
@@ -76,8 +76,8 @@ export default function MenuHome({products}) {
           return <article className={styles.productCard} key={key}><Link className={"pack "+styles.pack} href={detail(p)}><Photo product={p}/></Link>
             <h3><Link href={detail(p)}>{p.name}</Link></h3><div className="buy">
               {prices.length>0 && <strong>{prices.length>1?"ab ":""}{euro.format(Math.min(...prices)/100)}</strong>}
-              <Link className={"primary "+styles.portion} href={detail(p)}>Portion ansehen <span className="ctaArrow" aria-hidden="true">→</span></Link></div></article>;
-        })}</div><Link className="sectionLink" href="/menue">Alle Kollektionen →</Link>
+              <Link className={"primary "+styles.portion} href={detail(p)}>Jetzt auswählen <span className="ctaArrow" aria-hidden="true">→</span></Link></div></article>;
+        })}</div><Link className="sectionLink" href="/menue">Zur Speisekarte →</Link>
       </section>
       <div className={styles.meltingEdge} aria-hidden="true">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none" focusable="false">
@@ -85,35 +85,35 @@ export default function MenuHome({products}) {
         </svg>
       </div>
       <section id="idee" className={"idea "+styles.biscuitSection}><div className="content ideaInner"><div className="eyebrow">Unsere Idee</div>
-        <h2>Der Geschmack macht den Anfang.</h2><p>Vanilleeis durch die Presse, Erdbeersauce darüber und weiße Raspelschokolade zum Schluss.
-          {" "}<Link className="sectionLink" href={detail(guide)}>Spaghetti Eis entdecken →</Link></p></div></section>
+        <h2>Ein Klassiker zum Genießen.</h2><p>Vanilleeis, fruchtige Erdbeersauce und weiße Raspelschokolade – ein echter Klassiker.
+          {" "}<Link className="sectionLink" href={detail(guide)}>Spaghettieis entdecken →</Link></p></div></section>
       <TasteFinder products={products}/>
       {sundae && <section id="erdbeerpause" className={"content strawberryFeature "+styles.berrySection} aria-labelledby="erdbeer-title">
         <div className="strawberryPanel">
           <img className="campaignPhoto" src="/images/erdbeerpause-eis-taxi.webp"
-            alt="Eine Frau genießt einen Erdbeer Becher auf einer sonnigen Terrasse." width={1024} height={1024} loading="lazy"/>
+            alt="Eine Frau genießt einen Erdbeerbecher auf einer sonnigen Terrasse." width={1024} height={1024} loading="lazy"/>
           <div className="campaignCopy">
             <ScoopHeadline/>
             <p>Vanilleeis, frische Erdbeeren, Sahne und hausgemachte Erdbeersauce.</p>
             {!previewAvailable(sundae) && <p>Nur in der Erdbeersaison erhältlich.</p>}
-            <Link className="primary" href={detail(sundae)}>Erdbeer Becher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
+            <Link className="primary" href={detail(sundae)}>Erdbeerbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
           </div>
         </div>
       </section>}
       <section id="lieferung" className={"content "+styles.split+" "+styles.waveSection+" "+styles.matchaWave}><div><h2>So kommt dein Eis zu dir.</h2>
-        <p>Produkt und Größe wählen, die Lieferung prüfen und die Bestellung im Warenkorb ansehen.</p>
-        <Link className="primary" href={deliveryFeature ? "/menue/getraenke" : "/menue"}>{deliveryFeature ? "Getränke entdecken" : "Menü entdecken"} <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
+        <p>Wähle deine Favoriten und prüfe die Lieferung im Warenkorb. Dazu ein leckeres Getränk?</p>
+        <Link className="primary" href={deliveryFeature ? "/menue/getraenke" : "/menue"}>{deliveryFeature ? "Getränke entdecken" : "Zur Speisekarte"} <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
         <Photo product={deliveryFeature}/></section>
       <div className={styles.friendsSection}>
       <section ref={friendsSection} id="lieblingsmomente"
         className={"content "+styles.friends} aria-labelledby="friends-title">
         <div className={styles.friendsCopy} data-reveal="rise">
-          <h2 id="friends-title">Ein Tisch.<br/>Viele Lieblingsmomente.</h2>
-          <p>Für die kleine Pause zusammen: Jeder findet seinen Lieblingsbecher.</p>
-          <Link className="primary" href="/menue/eisbecher">Lieblingsbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
+          <h2 id="friends-title">Gemeinsam.<br/>Eis genießen.</h2>
+          <p>Ob mit Freunden oder Familie – für jeden ist ein Lieblingsbecher dabei.</p>
+          <Link className="primary" href="/menue/eisbecher">Eisbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
         </div>
         <img className={styles.friendsPhoto} data-reveal="photo" src="/images/eis-taxi-friends-v4.webp"
-          alt="Eine Frau und zwei Männer genießen Cookies Becher, Eisschokolade und Früchte Becher an einem kleinen Cafétisch im Freien."
+          alt="Eine Frau und zwei Männer genießen Cookies-Becher, Eisschokolade und Früchtebecher an einem kleinen Cafétisch im Freien."
           width={1400} height={1400} loading="lazy"/>
       </section>
       </div>

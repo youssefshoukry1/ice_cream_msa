@@ -17,22 +17,30 @@ const picks = [
 const euro = new Intl.NumberFormat("de-DE", {style:"currency", currency:"EUR"});
 const detail = product => product ? "/menue/produkt/" + product.slug : "/menue";
 
-function Photo({product, eager = false}) {
+function Photo({product, eager = false, fetchPriority}) {
   return product?.image && <img src={product.image + "?w=960&auto=format"} alt={product.name}
-    width={960} height={960} loading={eager ? "eager" : "lazy"}/>;
+    width={960} height={960} loading={eager ? "eager" : "lazy"} fetchPriority={fetchPriority}/>;
 }
 
 export default function MenuHome({products}) {
   const friendsSection = useRef(null);
   useScrollReveals(friendsSection);
-  const [slide, setSlide] = useState(0);
+  const [carousel, setCarousel] = useState({index: 0, direction: null});
   const [filter, setFilter] = useState("Alle");
   const byKey = new Map(products.filter(p => p.image && p.slug && previewAvailable(p)).map(p => [p.key,p]));
   const slides = heroKeys.map(key => byKey.get(key)).filter(Boolean);
-  const hero = slides[slide % slides.length];
+  const slide = carousel.index % slides.length;
+  const hero = slides[slide];
   const sundae = products.find(p => p.key === "desserts-19" && p.image && p.slug);
   const guide = byKey.get("desserts-27");
   const deliveryFeature = byKey.get("drinks-01");
+
+  function changeSlide(step) {
+    setCarousel(({index}) => ({
+      index: (index % slides.length + step + slides.length) % slides.length,
+      direction: step > 0 ? "next" : "previous",
+    }));
+  }
 
   return <>
     <header><div className="navwrap"><Link className="logo" href="/">Eis-Taxi.</Link>
@@ -40,14 +48,22 @@ export default function MenuHome({products}) {
       <Link className="cartbtn" href="/menue/warenkorb">Warenkorb</Link></div></header>
     {hero && <HeroHover />}
     <main id="inhalt">
-      {hero && <section className="hero" aria-label="Becher im Fokus">
+      {hero && <section className={`hero ${styles.carousel}`} aria-label="Becher im Fokus" data-slide-direction={carousel.direction}>
         <div className="intro"><div className="eyebrow"><span className="dash"/> Becher im Fokus</div>
-          <h1 className={styles.headline}>{hero.name}.</h1><p>{hero.description}</p>
+          <h1 className={`${styles.headline} ${styles.heroText}`}>
+            {slides.map(product => <span key={product.key} aria-hidden={product !== hero}>{product.name}.</span>)}
+          </h1>
+          <p className={styles.heroText}>
+            {slides.map(product => <span key={product.key} aria-hidden={product !== hero}>{product.description}</span>)}
+          </p>
           <Link className="primary" href={detail(hero)}>Becher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
-        <div className={"heroart "+styles.art}><Photo product={hero} eager/>
+        <div className={"heroart "+styles.art}>
+          {slides.map((product, index) => <div className={styles.heroPhoto} key={product.key} aria-hidden={product !== hero}>
+            <Photo product={product} eager fetchPriority={index === 0 ? "high" : "low"}/>
+          </div>)}
           {slides.length > 1 && <div className="photocontrol"><span>{slide + 1} / {slides.length}</span>
-            <button aria-label="Vorheriger Becher" onClick={()=>setSlide((slide+slides.length-1)%slides.length)}>←</button>
-            <button aria-label="Nächster Becher" onClick={()=>setSlide((slide+1)%slides.length)}>→</button></div>}</div>
+            <button aria-label="Vorheriger Becher" onClick={()=>changeSlide(-1)}>←</button>
+            <button aria-label="Nächster Becher" onClick={()=>changeSlide(1)}>→</button></div>}</div>
       </section>}
       <a className="delivery" href="#lieferung">Lieferung in Norderstedt · Mindestbestellwert 14,00 € · Liefergebühr 2,00 €</a>
       <section className="catalog content" id="sorten">

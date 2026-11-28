@@ -1,4 +1,32 @@
 .headline{font-size:clamp(48px,7vw,98px);overflow-wrap:anywhere}
+.heroText{display:grid;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+/* Inactive copy still contributes to the shared grid row's height. */
+.heroText > span{grid-area:1/1}
+.heroText > [aria-hidden="true"]{visibility:hidden}
+.heroPhoto{position:absolute;inset:0;opacity:0;pointer-events:none}
+.heroPhoto[aria-hidden="false"]{opacity:1;z-index:1}
+.art :global(.photocontrol){z-index:2}
+.art :global(.photocontrol) > span{min-inline-size:5ch;text-align:center;font-variant-numeric:tabular-nums}
+
+@media(prefers-reduced-motion:no-preference){
+  .carousel[data-slide-direction]{--hero-photo-offset:12px;--hero-ease:cubic-bezier(.2,0,0,1)}
+  .carousel[data-slide-direction="previous"]{--hero-photo-offset:-12px}
+  .carousel[data-slide-direction] .heroPhoto{transition:opacity 350ms ease-in-out}
+  .carousel[data-slide-direction] .heroPhoto[aria-hidden="false"]{animation:heroPhotoIn 350ms var(--hero-ease)}
+  .carousel[data-slide-direction] .heroText > [aria-hidden="false"]{animation:heroCopyIn 260ms var(--hero-ease) 90ms both}
+  .carousel[data-slide-direction] .headline > [aria-hidden="false"]{animation-delay:60ms}
+}
+
+@keyframes heroPhotoIn{
+  from{transform:translateX(var(--hero-photo-offset))}
+  to{transform:translateX(0)}
+}
+
+@keyframes heroCopyIn{
+  from{opacity:0;transform:translateY(6px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
 .meltingEdge{height:clamp(32px,5.5vw,80px);background:#f9dfd8;overflow:hidden;margin-top:-1px}
 .meltingEdge svg{display:block;width:100%;height:100%;fill:var(--gold)}
 .biscuitSection{position:relative;padding-bottom:38px}

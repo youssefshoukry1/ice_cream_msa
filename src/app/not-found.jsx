@@ -1,10 +1,15 @@
-import React from 'react'
+import Link from "next/link";
+import StoreHeader from "./StoreHeader";
+import StoreFooter from "./StoreFooter";
 
 export default function NotFound() {
-  return (
-    <div className='flex items-center justify-center min-h-screen bg-red-700'>
-      <h1 className='text-4xl font-bold'>404</h1>
-      <p className='text-2xl font-medium'>Page Not Found</p>
-    </div>
-  )
+  return <>
+    <StoreHeader />
+    <main id="inhalt" className="content infoPage">
+      <h1>Seite nicht gefunden</h1>
+      <p className="infoLead">Diese Seite ist nicht verfügbar. In der Speisekarte findest du die aktuellen Eisbecher, Sorten und Getränke.</p>
+      <Link className="primary" href="/menue">Zur Speisekarte</Link>
+    </main>
+    <StoreFooter />
+  </>;
 }

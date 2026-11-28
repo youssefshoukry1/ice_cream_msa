@@ -17,14 +17,19 @@ export const menuCollection = defineType({
 export const menuProduct = defineType({
   name: "menuProduct", title: "Menu products", type: "document",
   fields: [
-    name, slug, {name: "description", title: "German menu description", type: "text"},
+    name, slug,
+    {name: "displayName", title: "Storefront name", type: "string"},
+    {name: "shortDescription", title: "Short storefront description", type: "text", rows: 2,
+      description: "Use a short German description without portion sizes or printed menu codes."},
+    {name: "description", title: "Original menu description", type: "text"},
     {name: "primaryCollection", ...collectionRef, validation: required},
     {name: "otherCollections", type: "array", of: [collectionRef], validation: rule => rule.unique()},
     {name: "position", title: "Display order within menu panel", type: "number", validation: required},
     {name: "source", title: "Flyer location", type: "string", readOnly: true},
     {name: "image", type: "image", validation: rule => rule.required().assetRequired()},
     {name: "variants", title: "Portions and prices", type: "array", of: [{
-      type: "object", fields: [{name: "label", type: "string", validation: required}, price],
+      type: "object", fields: [{name: "label", type: "string", validation: required},
+        {name: "displayLabel", title: "Storefront portion label", type: "string"}, price],
       preview: {select: {label: "label", cents: "priceCents"}, prepare: ({label, cents}) =>
         ({title: label, subtitle: Number.isInteger(cents) ? (cents / 100).toLocaleString("de-DE", {style: "currency", currency: "EUR"}) : ""})},
     }]},

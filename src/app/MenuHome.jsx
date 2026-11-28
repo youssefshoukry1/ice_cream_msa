@@ -1,67 +1,183 @@
 "use client";
 
 import Link from "next/link";
-import {TasteFinder,OrderFaq,StoreFooter} from "./StoreSections";
-import {useRef, useState} from "react";
+import StoreHeader from "./StoreHeader";
+import {TasteFinder,OrderFaq} from "./StoreSections";
+import {lazy, Suspense, useCallback, useEffect, useRef, useState} from "react";
 import {useScrollReveals} from "./useScrollReveals";
-import HeroHover from "./HeroHover";
+import CatalogPhoto, {splitPhotoSizes} from "./CatalogPhoto";
 import ScoopHeadline from "./ScoopHeadline";
 import {previewAvailable} from "../lib/menu-config.mjs";
+import {deliveryFeatureKey, heroKeys, homepagePicks as picks, strawberryKey} from "../lib/storefront-content.mjs";
+import {productPath} from "../lib/menu-paths.mjs";
 import styles from "./MenuHome.module.css";
 
-const heroKeys = ["desserts-18", "desserts-27", "desserts-04", "desserts-17"];
-const picks = [
-  ["desserts-15", "Spaghettieis"], ["drinks-02", "Shakes & Getränke"],
-  ["extras-08", "Extras"], ["desserts-02", "Kinderbecher"],
-];
+const heroInterval = 4000;
+const HeroHover = lazy(() => import("./HeroHover"));
+const homepageCardSizes = "(max-width: 335px) calc(100vw - 40px), (max-width: 860px) calc(46vw - 8px), min(314px, 22vw)";
+const featurePhotoSizes = "(max-width: 700px) calc(100vw - clamp(40px, 8vw, 128px)), min(672px, 46vw)";
+const heroPhotoSizes = "(max-width: 650px) min(70.77vw, calc(76.92vw - 30.77px)), (max-width: 860px) 44vw, min(541px, 37vw)";
 const euro = new Intl.NumberFormat("de-DE", {style:"currency", currency:"EUR"});
-const detail = product => product ? "/menue/produkt/" + product.slug : "/menue";
+const detail = product => product ? productPath(product.slug) : "/menue";
 
-function Photo({product, eager = false, fetchPriority}) {
-  return product?.image && <img src={product.image + "?w=960&auto=format"} alt={product.name}
-    width={960} height={960} loading={eager ? "eager" : "lazy"} fetchPriority={fetchPriority}/>;
-}
-
-export default function MenuHome({products}) {
+export default function MenuHome({products, footer}) {
+  const heroSection = useRef(null);
+  const firstHeroImage = useRef(null);
   const friendsSection = useRef(null);
   useScrollReveals(friendsSection);
-  const [carousel, setCarousel] = useState({index: 0, direction: null});
+  const [carousel, setCarousel] = useState({index: 0, target: null, direction: null, pendingDirection: null});
+  const [photoStatus, setPhotoStatus] = useState(() => new Map());
+  const [preloadedPhoto, setPreloadedPhoto] = useState(null);
+  const [showHover, setShowHover] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [focusWithin, setFocusWithin] = useState(false);
+  const [motionAllowed, setMotionAllowed] = useState(false);
   const [filter, setFilter] = useState("Alle");
   const byKey = new Map(products.filter(p => p.image && p.slug && previewAvailable(p)).map(p => [p.key,p]));
   const slides = heroKeys.map(key => byKey.get(key)).filter(Boolean);
-  const slide = carousel.index % slides.length;
+  const slideCount = slides.length;
+  const slide = slideCount ? carousel.index % slideCount : 0;
   const hero = slides[slide];
-  const sundae = products.find(p => p.key === "desserts-19" && p.image && p.slug);
+  const firstHeroImageUrl = slides[0]?.image;
+  const hasHero = Boolean(hero);
+  const heroReady = photoStatus.has(hero?.image);
+  const targetPhoto = slides[carousel.target]?.image;
+  const targetReady = photoStatus.has(targetPhoto);
+  const nextPhoto = slideCount > 1 ? slides[(slide + 1) % slideCount].image : null;
+  const sundae = products.find(p => p.key === strawberryKey && p.image && p.slug);
   const guide = byKey.get("desserts-27");
-  const deliveryFeature = byKey.get("drinks-01");
+  const deliveryFeature = byKey.get(deliveryFeatureKey);
 
-  function changeSlide(step) {
-    setCarousel(({index}) => ({
-      index: (index % slides.length + step + slides.length) % slides.length,
-      direction: step > 0 ? "next" : "previous",
-    }));
-  }
+  const changeSlide = useCallback(step => {
+    setCarousel(current => {
+      const target = ((current.target ?? current.index) + step + slideCount) % slideCount;
+      return {...current, target, pendingDirection: step > 0 ? "next" : "previous"};
+    });
+  }, [slideCount]);
+
+  const updatePhotoStatus = useCallback((image, loaded) => {
+    setPhotoStatus(current => current.get(image) === loaded
+      ? current : new Map(current).set(image, loaded));
+  }, []);
+
+  useEffect(() => {
+    const image = firstHeroImage.current;
+    if (!firstHeroImageUrl || !image?.currentSrc || !image.complete) return;
+
+    // The initial server-rendered image can finish before React receives its load event.
+    let active = true;
+    const loaded = image.naturalWidth > 0;
+    const ready = loaded ? image.decode().catch(() => {}) : Promise.resolve();
+    ready.then(() => {
+      if (active) updatePhotoStatus(firstHeroImageUrl, loaded);
+    });
+    return () => {active = false;};
+  }, [firstHeroImageUrl, updatePhotoStatus]);
+
+  useEffect(() => {
+    if (!targetReady) return;
+    setCarousel(current => current.target === carousel.target
+      ? {...current, index: current.target, target: null, direction: current.pendingDirection} : current);
+  }, [carousel.target, targetReady]);
+
+  useEffect(() => {
+    if (!nextPhoto || !heroReady || !motionAllowed || paused) return;
+
+    let timer;
+    function preloadNext() {
+      timer = window.setTimeout(() => setPreloadedPhoto(nextPhoto), 800);
+    }
+
+    if (document.readyState === "complete") preloadNext();
+    else window.addEventListener("load", preloadNext, {once: true});
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("load", preloadNext);
+    };
+  }, [heroReady, motionAllowed, nextPhoto, paused]);
+
+  useEffect(() => {
+    const preference = window.matchMedia("(prefers-reduced-motion: no-preference)");
+    const update = () => setMotionAllowed(preference.matches);
+    update();
+    preference.addEventListener("change", update);
+    return () => preference.removeEventListener("change", update);
+  }, []);
+
+  useEffect(() => {
+    if (slideCount < 2 || !heroReady || carousel.target !== null ||
+        !motionAllowed || paused || hovered || focusWithin) return;
+    const timer = window.setTimeout(() => changeSlide(1), heroInterval);
+    return () => window.clearTimeout(timer);
+  }, [carousel.target, changeSlide, focusWithin, heroReady, hovered, motionAllowed, paused, slide, slideCount]);
+
+  useEffect(() => {
+    if (showHover || !heroSection.current) return;
+    const preference = window.matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+    function activate(event) {
+      if (event.pointerType === "mouse" && heroSection.current &&
+          event.clientY < heroSection.current.getBoundingClientRect().bottom &&
+          !document.querySelector("dialog[open]")) setShowHover(true);
+    }
+    function update() {
+      document.removeEventListener("pointermove", activate);
+      if (preference.matches) document.addEventListener("pointermove", activate, {passive: true});
+    }
+    update();
+    preference.addEventListener("change", update);
+    return () => {
+      preference.removeEventListener("change", update);
+      document.removeEventListener("pointermove", activate);
+    };
+  }, [showHover, hasHero]);
 
   return <>
-    <header><div className="navwrap"><Link className="logo" href="/">Eis-Taxi.</Link>
-      <nav aria-label="Hauptnavigation"><Link href="/menue">Speisekarte</Link><a href="#idee">Unsere Idee</a><a href="#lieferung">Lieferung</a></nav>
-      <Link className="cartbtn" href="/menue/warenkorb">Warenkorb</Link></div></header>
-    {hero && <HeroHover />}
+    <StoreHeader />
+    {hero && showHover && <Suspense fallback={null}><HeroHover /></Suspense>}
     <main id="inhalt">
-      {hero && <section className={`hero ${styles.carousel}`} aria-label="Eislieferservice Bonn" data-slide-direction={carousel.direction}>
+      {hero && <section ref={heroSection} className={`hero ${styles.carousel}`} aria-label="Eislieferservice Bonn" data-slide-direction={carousel.direction}
+        onPointerEnter={event => {if (event.pointerType === "mouse") setHovered(true);}}
+        onPointerLeave={event => {if (event.pointerType === "mouse") setHovered(false);}}
+        onFocus={() => setFocusWithin(true)}
+        onBlur={event => {if (!event.currentTarget.contains(event.relatedTarget)) setFocusWithin(false);}}>
         <div className="intro"><div className="eyebrow"><span className="dash"/> Eislieferservice Bonn</div>
-          <h1 className={`${styles.headline} ${styles.heroText}`}>
-            {slides.map(product => <span key={product.key} aria-hidden={product !== hero}>{product.name}.</span>)}
+          <h1 className={`${styles.headline} ${styles.heroText}`} aria-label={`${hero.name}.`}>
+            {slides.map(product => {
+              const name = product.name.replace(/(\p{L})(becher)$/iu, "$1\u00ad$2");
+              return <span key={product.key} className={name !== product.name ? styles.compoundHeadline : undefined}
+                aria-hidden={product !== hero}>{name}.</span>;
+            })}
           </h1>
           <p className={styles.heroText}>
             {slides.map(product => <span key={product.key} aria-hidden={product !== hero}>{product.description}</span>)}
           </p>
           <Link className="primary" href={detail(hero)}>Becher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
         <div className={"heroart "+styles.art}>
-          {slides.map((product, index) => <div className={styles.heroPhoto} key={product.key} aria-hidden={product !== hero}>
-            <Photo product={product} eager fetchPriority={index === 0 ? "high" : "low"}/>
-          </div>)}
-          {slides.length > 1 && <div className="photocontrol"><span>{slide + 1} / {slides.length}</span>
+          {slides.map((product, index) => {
+            const status = photoStatus.get(product.image);
+            const shouldLoad = index === 0 || index === slide || index === carousel.target ||
+              product.image === preloadedPhoto || status === true;
+            return <div className={styles.heroPhoto} key={product.key} aria-hidden={product !== hero}>
+              {shouldLoad && status !== false && <CatalogPhoto product={product} sizes={heroPhotoSizes}
+                ref={index === 0 ? firstHeroImage : undefined}
+                priority={index === 0 || index === carousel.target ? "high" : "low"}
+                onLoad={async event => {
+                  await event.currentTarget.decode().catch(() => {});
+                  updatePhotoStatus(product.image, true);
+                }}
+                onError={() => updatePhotoStatus(product.image, false)}
+              />}
+            </div>;
+          })}
+          {slideCount > 1 && <div className="photocontrol"><span>{slide + 1} / {slideCount}</span>
+            {motionAllowed && <button type="button" className={styles.rotationToggle}
+              aria-label={paused ? "Automatischen Wechsel fortsetzen" : "Automatischen Wechsel pausieren"}
+              onClick={() => setPaused(value => !value)}>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                {paused ? <path d="M5 3.5 13 8l-8 4.5z" /> : <path d="M4.5 3.5h2.25v9H4.5zm4.75 0h2.25v9H9.25z" />}
+              </svg>
+            </button>}
             <button aria-label="Vorheriger Becher" onClick={()=>changeSlide(-1)}>←</button>
             <button aria-label="Nächster Becher" onClick={()=>changeSlide(1)}>→</button></div>}</div>
       </section>}
@@ -73,7 +189,7 @@ export default function MenuHome({products}) {
           const p = byKey.get(key);
           if (!p) return null;
           const prices = p.variants?.map(v=>v.priceCents) ?? [];
-          return <article className={styles.productCard} key={key}><Link className={"pack "+styles.pack} href={detail(p)}><Photo product={p}/></Link>
+          return <article className={styles.productCard} key={key}><Link className={"pack "+styles.pack} href={detail(p)}><CatalogPhoto product={p} sizes={homepageCardSizes}/></Link>
             <h3><Link href={detail(p)}>{p.name}</Link></h3><div className="buy">
               {prices.length>0 && <strong>{prices.length>1?"ab ":""}{euro.format(Math.min(...prices)/100)}</strong>}
               <Link className={"primary "+styles.portion} href={detail(p)}>Jetzt auswählen <span className="ctaArrow" aria-hidden="true">→</span></Link></div></article>;
@@ -91,7 +207,8 @@ export default function MenuHome({products}) {
       {sundae && <section id="erdbeerpause" className={"content strawberryFeature "+styles.berrySection} aria-labelledby="erdbeer-title">
         <div className="strawberryPanel">
           <img className="campaignPhoto" src="/images/erdbeerpause-eis-taxi.webp"
-            alt="Eine Frau genießt einen Erdbeerbecher auf einer sonnigen Terrasse." width={1024} height={1024} loading="lazy"/>
+            srcSet="/images/erdbeerpause-eis-taxi-480.webp 480w, /images/erdbeerpause-eis-taxi-768.webp 768w, /images/erdbeerpause-eis-taxi.webp 1254w"
+            sizes={featurePhotoSizes} alt="Eine Frau genießt einen Erdbeerbecher auf einer sonnigen Terrasse." width={1254} height={1254} loading="lazy"/>
           <div className="campaignCopy">
             <ScoopHeadline/>
             <p>Vanilleeis, frische Erdbeeren, Sahne und hausgemachte Erdbeersauce.</p>
@@ -100,25 +217,26 @@ export default function MenuHome({products}) {
           </div>
         </div>
       </section>}
-      <section id="lieferung" className={"content "+styles.split+" "+styles.waveSection+" "+styles.matchaWave}><div><h2>So kommt dein Eis zu dir.</h2>
-        <p>Wähle deine Favoriten und prüfe die Lieferung im Warenkorb. Dazu ein leckeres Getränk?</p>
+      <section id="lieferung" className={"content "+styles.split+" "+styles.waveSection+" "+styles.matchaWave}><div><h2>Eislieferung in Bonn.</h2>
+        <p>Unser Eislieferservice in Bonn ist in Vorbereitung. In der Speisekarte kannst du schon jetzt Eisbecher, Spaghettieis und Getränke entdecken.</p>
         <Link className="primary" href={deliveryFeature ? "/menue/getraenke" : "/menue"}>{deliveryFeature ? "Getränke entdecken" : "Zur Speisekarte"} <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
-        <Photo product={deliveryFeature}/></section>
+        <CatalogPhoto product={deliveryFeature} sizes={splitPhotoSizes}/></section>
       <div className={styles.friendsSection}>
       <section ref={friendsSection} id="lieblingsmomente"
         className={"content "+styles.friends} aria-labelledby="friends-title">
-        <div className={styles.friendsCopy} data-reveal="rise">
+        <div className={styles.friendsCopy} data-reveal="fade">
           <h2 id="friends-title">Gemeinsam.<br/>Eis genießen.</h2>
           <p>Ob mit Freunden oder Familie – für jeden ist ein Lieblingsbecher dabei.</p>
-          <Link className="primary" href="/menue/eisbecher">Eisbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
+          <Link className="primary" href="/menue">Eisbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
         </div>
         <img className={styles.friendsPhoto} data-reveal="photo" src="/images/eis-taxi-friends-v4.webp"
+          srcSet="/images/eis-taxi-friends-v4-480.webp 480w, /images/eis-taxi-friends-v4-768.webp 768w, /images/eis-taxi-friends-v4.webp 1254w" sizes={featurePhotoSizes}
           alt="Eine Frau und zwei Männer genießen Cookies-Becher, Eisschokolade und Früchtebecher an einem kleinen Cafétisch im Freien."
-          width={1400} height={1400} loading="lazy"/>
+          width={1254} height={1254} loading="lazy"/>
       </section>
       </div>
       <OrderFaq/>
     </main>
-    <StoreFooter/>
+    {footer}
   </>;
 }

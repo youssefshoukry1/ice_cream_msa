@@ -8,7 +8,6 @@
 .paragraph { white-space: pre-line; line-height: 1.8; overflow-wrap: anywhere; }
 .placeholder { background: #ffedb1; color: #34190c; padding: 1px 4px; border-radius: 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .page section { scroll-margin-top: 24px; }
-.footer { align-items: center; font-size: 15px; line-height: 1.6; }
 @media (max-width: 650px) {
   .contents ol { columns: 1; }
   .notice, .contents { padding: 16px; }

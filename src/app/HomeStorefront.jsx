@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import BagIcon from "./BagIcon";
 import HeroHover from "./HeroHover";
 import ScoopHeadline from "./ScoopHeadline";
 import DeliveryQuote from "./DeliveryQuote";
@@ -18,7 +19,7 @@ function packInfo(flavor) {
 }
 const unavailable = "Derzeit nicht verfügbar";
 function Icon({name}) {
-  const paths = { bag: <><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V7a4 4 0 018 0v2"/></>, arrow: <><path d="M4 12h15m-6-6 6 6-6 6"/></>, spoon: <><ellipse cx="15" cy="7.5" rx="4.2" ry="6" transform="rotate(34 15 7.5)"/><path d="m12 12-8 10"/></>, menu: <path d="M3 7h18M3 12h18M3 17h18"/>, box: <><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4m-9 4v10"/></> };
+  const paths = { arrow: <><path d="M4 12h15m-6-6 6 6-6 6"/></>, spoon: <><ellipse cx="15" cy="7.5" rx="4.2" ry="6" transform="rotate(34 15 7.5)"/><path d="m12 12-8 10"/></>, menu: <path d="M3 7h18M3 12h18M3 17h18"/>, box: <><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4m-9 4v10"/></> };
   return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
 }
 export default function HomeStorefront({ products }) {
@@ -106,7 +107,7 @@ export default function HomeStorefront({ products }) {
   const nav = <><a href="#sorten" onClick={()=>setPanel(null)}>Eissorten</a><a href="#idee" onClick={()=>setPanel(null)}>Unsere Idee</a><a href="#versand" onClick={()=>setPanel(null)}>Versand &amp; Fragen</a></>;
   return <>
     <a className="skip" href="#inhalt">Zum Inhalt</a>
-    <header><div className="navwrap"><a className="logo" href="#inhalt" aria-label="Löffelwerk Startseite">Löffelwerk<span>.</span></a><nav aria-label="Hauptnavigation">{nav}</nav><div className="tools"><button className="cartbtn" aria-label={`Warenkorb, ${count} Artikel`} onClick={()=>setPanel("cart")}><Icon name="bag"/><span>Warenkorb</span><b>{count}</b></button><button className="menubtn" aria-label="Menü öffnen" onClick={()=>setPanel("menu")}><Icon name="menu"/></button></div></div></header>
+    <header><div className="navwrap"><a className="logo" href="#inhalt" aria-label="Löffelwerk Startseite">Löffelwerk<span>.</span></a><nav aria-label="Hauptnavigation">{nav}</nav><div className="tools"><button className="cartbtn" aria-label={`Warenkorb, ${count} Artikel`} onClick={()=>setPanel("cart")}><BagIcon/><span>Warenkorb</span><b>{count}</b></button><button className="menubtn" aria-label="Menü öffnen" onClick={()=>setPanel("menu")}><Icon name="menu"/></button></div></div></header>
     <HeroHover />
     <main id="inhalt" ref={main}>
       <section className="hero" aria-label="Eis im Mittelpunkt">

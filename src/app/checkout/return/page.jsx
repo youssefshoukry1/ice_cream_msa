@@ -4,7 +4,7 @@ import {checkoutReturnStatus, stripeSandbox} from "../../../lib/stripe-checkout.
 import {hasRecordedOrder, sandboxSessionId} from "../../../lib/orders.mjs";
 
 export const dynamic = "force-dynamic";
-export const metadata = {title: "Testzahlung | Löffelwerk", robots: {index: false}};
+export const metadata = {title: "Testzahlung | EisTaxi Bonn", robots: {index: false, follow: false}};
 
 const messages = {
   paid: ["Testzahlung bestätigt.", "Die Erfassung der Testbestellung ist noch nicht bestätigt. Lade diese Seite später erneut."],

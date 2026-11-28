@@ -1,0 +1,210 @@
+.drawer {
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(100%, 464px);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 22px 0 0 22px;
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.drawer::backdrop {
+  background: rgb(33 17 10 / 48%);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.top, .title, .itemTop, .itemActions, .stepper, .amount, .total, .secondaryActions {
+  display: flex;
+  align-items: center;
+}
+
+.top {
+  justify-content: space-between;
+  flex: none;
+  padding: 14px clamp(16px, 4vw, 26px);
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.title { gap: 10px; }
+.title h2 { font-size: clamp(28px, 5vw, 38px); }
+.title h2:focus { outline: none; }
+
+.count {
+  min-width: 26px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--ink);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.close, .stepper button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.close {
+  flex: none;
+  border-radius: 50%;
+  font-size: 28px;
+}
+
+.close:hover { background: rgb(255 250 241 / 12%); }
+
+.notice {
+  flex: none;
+  margin: 0;
+  padding: 8px clamp(16px, 4vw, 26px);
+  background: #e6edda;
+  font-weight: 700;
+}
+
+.items {
+  flex: 1;
+  min-height: 0;
+  padding: 0 clamp(16px, 4vw, 26px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  padding-block: clamp(32px, 9vh, 76px);
+  text-align: center;
+}
+
+.empty p { margin: 14px 0 20px; }
+.list { padding: 0; margin: 0; list-style: none; }
+
+.item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.item:last-child { border-bottom: 0; }
+
+.photo {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #f3ded5;
+}
+
+.itemTop, .itemActions, .amount, .total, .secondaryActions {
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.itemTop { align-items: flex-start; }
+.itemTop strong:first-child { overflow-wrap: anywhere; }
+.itemTop strong + strong { white-space: nowrap; }
+.itemCopy p { margin: 3px 0 6px; font-size: 13px; }
+.itemActions { flex-wrap: wrap; }
+
+.stepper {
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.stepper button { border-radius: 50%; }
+.stepper button:hover:not(:disabled) { background: #f3ded5; }
+.stepper span { min-width: 2ch; text-align: center; font-variant-numeric: tabular-nums; }
+
+.textButton, .secondaryActions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.summary {
+  flex: none;
+  max-height: 60%;
+  padding: 14px clamp(16px, 4vw, 26px) env(safe-area-inset-bottom, 0px);
+  overflow: auto;
+  border-top: 1px solid var(--line);
+  background: #fff8eb;
+  overscroll-behavior: contain;
+}
+
+.delivery {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.delivery label { font-size: 14px; font-weight: 700; }
+
+.delivery input {
+  width: min(100%, 160px);
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.total { font-size: 18px; }
+.error { margin: 0; color: #a02931; font-size: 14px; }
+
+.action {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.drawer button:disabled { cursor: default; opacity: .55; }
+.rules { margin: 8px 0 0; font-size: 12px; }
+.secondaryActions { flex-wrap: wrap; }
+
+@media (max-width: 520px) {
+  .drawer { width: 100%; border-radius: 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .drawer[open] { animation: drawerEnter 260ms cubic-bezier(.2, 0, 0, 1); }
+  .drawer[open]::backdrop { animation: backdropEnter 180ms ease-out; }
+}
+
+@keyframes drawerEnter {
+  from { transform: translateX(64px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes backdropEnter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

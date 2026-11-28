@@ -1,6 +1,7 @@
 /.env*
 /.vercel/
 /.next/
+/.next-baseline/
 /node_modules/
 /research/
 /menu-review/

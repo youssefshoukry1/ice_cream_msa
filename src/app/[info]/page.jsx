@@ -1,18 +1,21 @@
 import Link from "next/link";
+import StoreHeader from "../StoreHeader";
+import StoreFooter from "../StoreFooter";
 import Image from "next/image";
 import {notFound} from "next/navigation";
 import {legalDraftDate, legalPages} from "../../lib/legal-pages.mjs";
-import {legalNavigation} from "../../lib/legal-navigation.mjs";
+import {brandEmail} from "../../lib/storefront-brand.mjs";
+import {aboutDescription, noIndex, publicMetadata} from "../../lib/storefront-seo.mjs";
 import styles from "./information.module.css";
 
 const pages = {
   "ueber-uns": {
-    title: "Unsere Idee",
-    lead: "Vier Sorten, vier Geschmacksrichtungen. Bei Löffelwerk beginnt die Auswahl mit dem, worauf du gerade Lust hast.",
+    title: "Über EisTaxi Bonn",
+    lead: "EisTaxi Bonn zeigt dir die Speisekarte und die Idee hinter unserem geplanten Eislieferservice in Bonn.",
     image: true,
     sections: [
-      {title: "Nach Geschmack entdecken", paragraphs: ["Nussig, fruchtig oder klassisch? Mit den Filtern findest du passende Becher. In der Sortenübersicht siehst du Füllmenge, Becherpreis und Preis pro Liter auf einen Blick."]},
-      {title: "Über Löffelwerk", paragraphs: ["Löffelwerk ist der Markenentwurf für diesen Eis-Shop. Die Geschichte der Manufaktur und Einblicke in die Herstellung folgen mit der Vorstellung der Marke."]},
+      {title: "Nach Geschmack entdecken", paragraphs: ["Ob Pistazienbecher, Spaghettieis oder Milchshake: Auf der Speisekarte findest du die Sorten, Portionsgrößen und Preise. Der Geschmacksfinder hilft dir, eine passende Sorte zu entdecken."]},
+      {title: "Eislieferung in Bonn", paragraphs: [`Die Lieferung ist in Vorbereitung. Fragen zur Speisekarte oder zum geplanten Service beantworten wir unter ${brandEmail}.`]},
     ],
   },
   kontakt: {
@@ -32,9 +35,15 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({params}) {
   const {info} = await params;
+  if (info === "ueber-uns") return publicMetadata({
+    title: "Über EisTaxi Bonn | Unser geplanter Eislieferservice",
+    description: aboutDescription,
+    path: "/ueber-uns",
+  });
   return {
-    title: `${pages[info]?.title ?? "Informationen"} · EisTaxi Bonn`,
-    robots: {index: false, follow: false},
+    title: `${pages[info]?.title ?? "Informationen"} | EisTaxi Bonn`,
+    description: info === "kontakt" ? `Kontakt zu EisTaxi Bonn per E-Mail an ${brandEmail}.` : undefined,
+    robots: noIndex,
   };
 }
 
@@ -42,7 +51,7 @@ function Text({text}) {
   // Keep visible review placeholders and make known contact/provider links usable.
   return text.split(/(\[[^\]\n]+\]|https?:\/\/[^\s]+|info@eistaxi-bonn\.de)/g).map((part, index) => {
     if (part.startsWith("[") && part.endsWith("]")) return <mark className={styles.placeholder} key={index}>{part}</mark>;
-    if (part === "info@eistaxi-bonn.de") return <a key={index} href={`mailto:${part}`}>{part}</a>;
+    if (part === brandEmail) return <a key={index} href={`mailto:${part}`}>{part}</a>;
     if (/^https?:\/\//.test(part)) return <a key={index} href={part}>{part}</a>;
     return part;
   });
@@ -54,10 +63,7 @@ export default async function InformationPage({params}) {
   if (!page) notFound();
   const draft = info in legalPages || info === "kontakt";
   return <>
-    <header><div className="navwrap">
-      <Link className="logo" href="/">EisTaxi Bonn<span>.</span></Link>
-      <Link href="/menue">Zur Speisekarte →</Link>
-    </div></header>
+    <StoreHeader />
     <main id="inhalt" className={`content infoPage ${styles.page}`}>
       <Link href="/" className="backLink">← Startseite</Link>
       <h1>{info === "datenschutz" ? <>Datenschutz<wbr/>erklärung</> : info === "lebensmittelinformationen" ? <>Lebensmittel<wbr/>informationen</> : page.title}</h1>
@@ -79,13 +85,12 @@ export default async function InformationPage({params}) {
         </section>)}
         {info === "kontakt" && <Link href="/versand">Lieferung und Zahlung →</Link>}
         {info === "agb" && <Link href="/widerruf">Widerruf und Ausnahmen →</Link>}
+        {info === "ueber-uns" && <Link href="/menue">Zur Speisekarte →</Link>}
         </div>
-        {page.image && <Image src="/images/pistazie.webp" alt="Pistazieneis im Löffelwerk-Becher" width={500} height={500}/>}
+        {page.image && <Image src="/images/eistaxi-social.jpg" alt="EisTaxi Bonn und ein Pistazienbecher"
+          width={1200} height={630} sizes="(max-width: 650px) 90vw, 500px"/>}
       </div>
     </main>
-    <footer><nav className={`content infoFooter ${styles.footer}`} aria-label="Rechtliche Informationen">
-      {legalNavigation.map(({slug, title}) => <Link key={slug} href={`/${slug}`} aria-current={info === slug ? "page" : undefined}>{title}</Link>)}
-      <Link href="/kontakt" aria-current={info === "kontakt" ? "page" : undefined}>Kontakt</Link>
-    </nav></footer>
+    <StoreFooter currentPage={info} />
   </>;
 }

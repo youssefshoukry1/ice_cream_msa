@@ -1,4 +1,11 @@
 const nextConfig = {
+  distDir: process.env.LOCAL_PERFORMANCE_BASELINE === "true" ? ".next-baseline" : ".next",
+  async redirects() {
+    return [
+      {source: "/menue/warenkorb", destination: "/menue?cart=open", permanent: false},
+      {source: "/menue/eisbecher", destination: "/menue", permanent: true},
+    ];
+  },
   images: {
     remotePatterns: [{
       protocol: "https",

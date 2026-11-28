@@ -16,6 +16,54 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Local SEO and performance baseline
+
+Set `SITE_URL=https://www.eistaxi-bonn.de` and `SITE_INDEXABLE=false` in the ignored
+root `.env.local`. `SITE_URL` supplies the absolute base for SEO metadata.
+Missing or disabled `SITE_INDEXABLE` makes the storefront default to
+`noindex, nofollow`. An explicit `true` requires an HTTPS site origin.
+`CHECKOUT_ORIGIN` is configured separately for Stripe.
+
+Use a production build on a separate port to measure performance while the
+development server is running.
+
+```bash
+LOCAL_PERFORMANCE_BASELINE=true npm run build
+LOCAL_PERFORMANCE_BASELINE=true npm run start -- --hostname 127.0.0.1 --port 3001
+```
+
+Run Lighthouse against port 3001 using its default mobile throttling and a
+fresh browser session for each run. Use the median of three runs per URL.
+Record the Lighthouse and Chrome versions before comparing builds.
+
+```bash
+npx --yes lighthouse@12.8.2 http://127.0.0.1:3001/ \
+  --only-categories=performance,seo --chrome-flags="--headless --disable-extensions" \
+  --output=json --output-path=/tmp/eistaxi-home-1.json
+```
+
+Repeat for `/menue`, `/menue/produkt/desserts-18-pistazien-becher`, and `/kontakt`.
+Use a distinct output path for each run.
+
+Published storefront catalog queries revalidate after 60 seconds. A request may
+receive the prior result while Next.js refreshes it. Draft preview, cart
+lookups, delivery quotes, and checkout price checks fetch current data without
+using the storefront cache.
+
+To verify the launch indexing behavior on loopback, set `SITE_INDEXABLE=true`
+for both the local production build and server command. Leave the value
+`false` in `.env.local` for development and review. Vercel previews and local
+draft-mode sessions stay noindex. In launch mode the sitemap contains the
+homepage, about page, and the published menu pages. In review mode the sitemap
+returns 404. Contact and legal drafts and checkout routes stay noindex.
+`/menue` is the canonical Eisbecher route.
+
+Verify the public domain, approved delivery coverage, operating hours and
+public phone number before launch review. Confirm whether customers are
+served at the business address before configuring a location or service-area
+profile. The current homepage publishes Organization and WebSite data with
+the brand, configured URL, logo, and email.
+
 ## Local Sanity setup
 
 Use Node.js 22.20 or later for the Studio dependencies. The local storefront and standalone Studio default to

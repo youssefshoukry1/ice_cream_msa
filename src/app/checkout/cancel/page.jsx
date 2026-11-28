@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export const metadata = {title: "Testzahlung abgebrochen | Löffelwerk", robots: {index: false}};
+export const metadata = {title: "Testzahlung abgebrochen | EisTaxi Bonn", robots: {index: false, follow: false}};
 
 export default function CheckoutCancel() {
   return (

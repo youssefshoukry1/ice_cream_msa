@@ -8,6 +8,7 @@ import {useScrollReveals} from "./useScrollReveals";
 import CatalogPhoto, {splitPhotoSizes} from "./CatalogPhoto";
 import ScoopHeadline from "./ScoopHeadline";
 import {previewAvailable} from "../lib/menu-config.mjs";
+import {prepareHeroSlide} from "../lib/hero-content.mjs";
 import {deliveryFeatureKey, heroKeys, homepagePicks as picks, strawberryKey} from "../lib/storefront-content.mjs";
 import {productPath} from "../lib/menu-paths.mjs";
 import styles from "./MenuHome.module.css";
@@ -17,6 +18,7 @@ const HeroHover = lazy(() => import("./HeroHover"));
 const homepageCardSizes = "(max-width: 335px) calc(100vw - 40px), (max-width: 860px) calc(46vw - 8px), min(314px, 22vw)";
 const featurePhotoSizes = "(max-width: 700px) calc(100vw - clamp(40px, 8vw, 128px)), min(672px, 46vw)";
 const heroPhotoSizes = "(max-width: 650px) min(70.77vw, calc(76.92vw - 30.77px)), (max-width: 860px) 44vw, min(541px, 37vw)";
+const singleLineHeadlines = new Set(["PISTAZIENBECHER.", "SPAGHETTI EIS.", "SALTED CARAMEL.", "SCHOKOLADENBECHER."]);
 const euro = new Intl.NumberFormat("de-DE", {style:"currency", currency:"EUR"});
 const detail = product => product ? productPath(product.slug) : "/menue";
 
@@ -35,7 +37,7 @@ export default function MenuHome({products, footer}) {
   const [motionAllowed, setMotionAllowed] = useState(false);
   const [filter, setFilter] = useState("Alle");
   const byKey = new Map(products.filter(p => p.image && p.slug && previewAvailable(p)).map(p => [p.key,p]));
-  const slides = heroKeys.map(key => byKey.get(key)).filter(Boolean);
+  const slides = heroKeys.map(key => byKey.get(key)).filter(Boolean).map(prepareHeroSlide);
   const slideCount = slides.length;
   const slide = slideCount ? carousel.index % slideCount : 0;
   const hero = slides[slide];
@@ -142,13 +144,15 @@ export default function MenuHome({products, footer}) {
         onFocus={() => setFocusWithin(true)}
         onBlur={event => {if (!event.currentTarget.contains(event.relatedTarget)) setFocusWithin(false);}}>
         <div className="intro"><div className="eyebrow"><span className="dash"/> Eislieferservice Bonn</div>
-          <h1 className={`${styles.headline} ${styles.heroText}`} aria-label={`${hero.name}.`}>
+          <h1 className={`${styles.headline} ${styles.heroText}`} aria-label={hero.title}>
             {slides.map(product => {
-              const name = product.name.replace(/(\p{L})(becher)$/iu, "$1\u00ad$2");
-              const headlineClass = /^spaghetti eis$/i.test(name) ? styles.spaghettiHeadline :
-                name !== product.name ? styles.compoundHeadline : undefined;
+              const titleKey = product.title.toUpperCase();
+              const singleLine = singleLineHeadlines.has(titleKey);
+              const text = singleLine ? product.title : product.title.replace(/(\p{L})(becher)(?=[.!?…]$)/iu, "$1\u00ad$2");
+              const headlineClass = titleKey === "SCHOKOLADENBECHER." ? styles.longSingleLineHeadline :
+                singleLine ? styles.singleLineHeadline : text !== product.title ? styles.compoundHeadline : undefined;
               return <span key={product.key} className={headlineClass}
-                aria-hidden={product !== hero}>{name}.</span>;
+                aria-hidden={product !== hero}>{text}</span>;
             })}
           </h1>
           <p className={styles.heroText}>

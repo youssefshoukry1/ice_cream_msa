@@ -145,7 +145,9 @@ export default function MenuHome({products, footer}) {
           <h1 className={`${styles.headline} ${styles.heroText}`} aria-label={`${hero.name}.`}>
             {slides.map(product => {
               const name = product.name.replace(/(\p{L})(becher)$/iu, "$1\u00ad$2");
-              return <span key={product.key} className={name !== product.name ? styles.compoundHeadline : undefined}
+              const headlineClass = /^spaghetti eis$/i.test(name) ? styles.spaghettiHeadline :
+                name !== product.name ? styles.compoundHeadline : undefined;
+              return <span key={product.key} className={headlineClass}
                 aria-hidden={product !== hero}>{name}.</span>;
             })}
           </h1>

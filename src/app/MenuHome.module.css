@@ -1,6 +1,7 @@
 .heroText{display:grid;grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
 .carousel .headline{container-type:inline-size;font-size:clamp(44px,6vw,88px);letter-spacing:-.04em;overflow-wrap:break-word}
 .compoundHeadline{font-size:min(1em,max(38px,11.6cqi));letter-spacing:-.04em}
+.spaghettiHeadline{font-size:min(1em,12cqi);white-space:nowrap}
 /* Inactive copy still contributes to the shared grid row's height. */
 .heroText > span{grid-area:1/1}
 .heroText > [aria-hidden="true"]{visibility:hidden}

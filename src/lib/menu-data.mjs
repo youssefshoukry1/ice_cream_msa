@@ -1,12 +1,12 @@
 import "server-only";
 import {sanity} from "./sanity.mjs";
-import {menuDraftPreview, bonnPreview} from "./site-config.mjs";
+import {menuDraftPreview, bonnCatalog} from "./site-config.mjs";
 import {collectionPath, productPath} from "./menu-paths.mjs";
 import {flavorSelectionKeys, previewAvailable} from "./menu-config.mjs";
 import {bonnContent, originalContent} from "./storefront-content.mjs";
 
-const {heroKeys, homepagePicks, tastes, guideKey, strawberryKey, deliveryFeatureKey} = bonnPreview ? bonnContent : originalContent;
-const prefix = bonnPreview ? "bonn-v1-" : "eistaxi-2026-";
+const {heroKeys, homepagePicks, tastes, guideKey, strawberryKey, deliveryFeatureKey} = bonnCatalog ? bonnContent : originalContent;
+const prefix = bonnCatalog ? "bonn-v1-" : "eistaxi-2026-";
 const productFilter = `_type == "menuProduct" && _id match "${prefix}*"`;
 const collections = `*[_type == "menuCollection" && _id match "${prefix}*"]`;
 const collectionFields = 'name, "slug": slug.current';
@@ -28,7 +28,7 @@ const pricingFields = `"scoopFlavors": select(_id in $bonnFlavorConsumers => *[_
 
 const toId = key => prefix + key;
 const toKey = id => id.replace(/^drafts\./, "").slice(prefix.length);
-const placeholderIds = bonnPreview ? [
+const placeholderIds = bonnCatalog ? [
   "item-11-1", "item-11-2", "item-11-3", "item-11-4", "item-11-5", "item-11-6", "item-11-7",
   "item-11-8", "item-11-9", "item-11-10", "item-11-11", "item-11-12", "item-11-13", "item-11-14",
   "item-24-23", "item-24-25", "item-24-27", "item-24-29", "item-24-31", "item-24-33", "item-24-35",
@@ -56,7 +56,7 @@ function compactCard({_id, slug, name, image, variants, note}) {
 }
 
 function fetchMenu(query, params, browse) {
-  params = {...params, placeholderIds, bonnFlavorConsumers: bonnPreview ? ["item-10-2", ...Array.from({length:8}, (_,i)=>`item-${i+1}-1`)].map(toId) : []};
+  params = {...params, placeholderIds, bonnFlavorConsumers: bonnCatalog ? ["item-10-2", ...Array.from({length:8}, (_,i)=>`item-${i+1}-1`)].map(toId) : []};
   if (menuDraftPreview) {
     const preview = sanity.withConfig({perspective: "drafts", token: process.env.SANITY_MENU_PREVIEW_TOKEN});
     return preview.fetch(query, params, {cache: "no-store"});

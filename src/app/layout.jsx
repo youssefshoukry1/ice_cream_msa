@@ -1,7 +1,7 @@
-﻿import "./globals.css";
+import "./globals.css";
 
 import StoreCart from "./StoreCart";
-import {bonnPreview, siteIndexable, siteUrl} from "../lib/site-config.mjs";
+import {bonnCatalog, siteIndexable, siteUrl} from "../lib/site-config.mjs";
 import {brandName} from "../lib/storefront-brand.mjs";
 
 export const metadata = {
@@ -13,6 +13,6 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return <html lang="de">
     <head><link rel="preconnect" href="https://cdn.sanity.io" /></head>
-    <body data-bonn-preview={bonnPreview || undefined}><StoreCart>{children}</StoreCart></body>
+    <body data-bonn-preview={bonnCatalog || undefined}><StoreCart>{children}</StoreCart></body>
   </html>;
 }

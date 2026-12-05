@@ -1,6 +1,6 @@
 import {cache} from "react";
 import {notFound, redirect} from "next/navigation";
-import {bonnPreview} from "../../../lib/site-config.mjs";
+import {bonnCatalog} from "../../../lib/site-config.mjs";
 import {readMenuCollection, readMenuProduct} from "../../../lib/menu-data.mjs";
 import {collectionPath, productPath} from "../../../lib/menu-paths.mjs";
 import {menuDescription, productDescription, publicMetadata} from "../../../lib/storefront-seo.mjs";
@@ -10,9 +10,9 @@ export const revalidate = 0;
 
 const readPage = cache(async (section, slug, length) => {
   if (length > 2 || (section === "produkt") !== Boolean(slug)) notFound();
-  if (bonnPreview && slug && Object.hasOwn(bonnReplacements, slug)) redirect(productPath(bonnReplacements[slug]));
-  if (bonnPreview && section === "getraenke") redirect(collectionPath("eisgetranke"));
-  if (bonnPreview && section === "eissorten") redirect(collectionPath("eissorten-portionen"));
+  if (bonnCatalog && slug && Object.hasOwn(bonnReplacements, slug)) redirect(productPath(bonnReplacements[slug]));
+  if (bonnCatalog && section === "getraenke") redirect(collectionPath("eisgetranke"));
+  if (bonnCatalog && section === "eissorten") redirect(collectionPath("eissorten-portionen"));
   const menu = slug ? await readMenuProduct(slug) : await readMenuCollection(section || "eisbecher");
   if (!menu) notFound();
   return menu;

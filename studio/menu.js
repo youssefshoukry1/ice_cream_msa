@@ -26,7 +26,18 @@ export const menuProduct = defineType({
     {name: "otherCollections", type: "array", of: [collectionRef], validation: rule => rule.unique()},
     {name: "position", title: "Display order within menu panel", type: "number", validation: required},
     {name: "source", title: "Flyer location", type: "string", readOnly: true},
-    {name: "image", type: "image", validation: rule => rule.required().assetRequired()},
+    {name: "image", type: "image", validation: rule => rule.custom((value, {document}) => {
+      if (value?.asset?._ref) return true;
+      if (!value && document?._id?.replace(/^drafts\./, "").startsWith("bonn-v1-")) return true;
+      return "Select a product image.";
+    })},
+    {name: "menuEntries", title: "Bonn menu source entries", type: "array", readOnly: true,
+      hidden: ({value}) => !value?.length,
+      of: [{type: "object", fields: [
+        {name: "source", type: "string"}, {name: "name", type: "string"},
+        {name: "role", type: "string"}, {name: "printedPrice", type: "string"},
+        {name: "sourceNote", type: "text"},
+      ], preview: {select: {title: "name", subtitle: "source"}}}]},
     {name: "variants", title: "Portions and prices", type: "array", of: [{
       type: "object", fields: [{name: "label", type: "string", validation: required},
         {name: "displayLabel", title: "Storefront portion label", type: "string"}, price],

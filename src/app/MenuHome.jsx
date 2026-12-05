@@ -9,7 +9,7 @@ import CatalogPhoto, {splitPhotoSizes} from "./CatalogPhoto";
 import ScoopHeadline from "./ScoopHeadline";
 import {previewAvailable} from "../lib/menu-config.mjs";
 import {prepareHeroSlide} from "../lib/hero-content.mjs";
-import {deliveryFeatureKey, heroKeys, homepagePicks as picks, strawberryKey} from "../lib/storefront-content.mjs";
+import {bonnContent, originalContent} from "../lib/storefront-content.mjs";
 import {productPath} from "../lib/menu-paths.mjs";
 import styles from "./MenuHome.module.css";
 
@@ -23,6 +23,8 @@ const euro = new Intl.NumberFormat("de-DE", {style:"currency", currency:"EUR"});
 const detail = product => product ? productPath(product.slug) : "/menue";
 
 export default function MenuHome({products, footer}) {
+  const bonn = products.some(p => p.key.startsWith("item-"));
+  const {deliveryFeatureKey, heroKeys, homepagePicks: picks, strawberryKey, guideKey} = bonn ? bonnContent : originalContent;
   const heroSection = useRef(null);
   const firstHeroImage = useRef(null);
   const friendsSection = useRef(null);
@@ -48,7 +50,7 @@ export default function MenuHome({products, footer}) {
   const targetReady = photoStatus.has(targetPhoto);
   const nextPhoto = slideCount > 1 ? slides[(slide + 1) % slideCount].image : null;
   const sundae = products.find(p => p.key === strawberryKey && p.image && p.slug);
-  const guide = byKey.get("desserts-27");
+  const guide = byKey.get(guideKey);
   const deliveryFeature = byKey.get(deliveryFeatureKey);
 
   const changeSlide = useCallback(step => {
@@ -136,7 +138,9 @@ export default function MenuHome({products, footer}) {
 
   return <>
     <StoreHeader />
-    {hero && showHover && <Suspense fallback={null}><HeroHover /></Suspense>}
+    {hero && showHover && <Suspense fallback={null}>
+      <HeroHover pineapple={bonn}/>
+    </Suspense>}
     <main id="inhalt">
       {hero && <section ref={heroSection} className={`hero ${styles.carousel}`} aria-label="Eislieferservice Bonn" data-slide-direction={carousel.direction}
         onPointerEnter={event => {if (event.pointerType === "mouse") setHovered(true);}}
@@ -158,13 +162,14 @@ export default function MenuHome({products, footer}) {
           <p className={styles.heroText}>
             {slides.map(product => <span key={product.key} aria-hidden={product !== hero}>{product.description}</span>)}
           </p>
-          <Link className="primary" href={detail(hero)}>Becher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
+          <Link className="primary" href={detail(hero)}>{bonn ? "Produkt entdecken" : "Becher entdecken"} <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
         <div className={"heroart "+styles.art}>
           {slides.map((product, index) => {
             const status = photoStatus.get(product.image);
             const shouldLoad = index === 0 || index === slide || index === carousel.target ||
               product.image === preloadedPhoto || status === true;
-            return <div className={styles.heroPhoto} key={product.key} aria-hidden={product !== hero}>
+            return <div className={styles.heroPhoto} key={product.key} aria-hidden={product !== hero}
+              data-hero-product={bonn ? product.key : undefined}>
               {shouldLoad && status !== false && <CatalogPhoto product={product} sizes={heroPhotoSizes}
                 ref={index === 0 ? firstHeroImage : undefined}
                 priority={index === 0 || index === carousel.target ? "high" : "low"}
@@ -187,7 +192,7 @@ export default function MenuHome({products, footer}) {
             <button aria-label="Vorheriger Becher" onClick={()=>changeSlide(-1)}>←</button>
             <button aria-label="Nächster Becher" onClick={()=>changeSlide(1)}>→</button></div>}</div>
       </section>}
-      <a className="delivery" href="#lieferung">Geplante Lieferung in Bonn · Mindestbestellwert 14,00 € · Liefergebühr 2,00 €</a>
+      <a className="delivery" href="#lieferung">{bonn ? "Testlieferung" : "Geplante Lieferung in Bonn"} · Mindestbestellwert 14,00 € · Liefergebühr 2,00 €</a>
       <section className="catalog content" id="sorten">
         <div className="cathead"><h2>Unsere Eiswelt.</h2><div className="filters" aria-label="Auswahl filtern">
           {["Alle",...picks.filter(([key])=>byKey.has(key)).map(([,label])=>label)].map(label=><button key={label} aria-pressed={filter===label} onClick={()=>setFilter(label)}>{label}</button>)}</div></div>
@@ -195,7 +200,11 @@ export default function MenuHome({products, footer}) {
           const p = byKey.get(key);
           if (!p) return null;
           const prices = p.variants?.map(v=>v.priceCents) ?? [];
-          return <article className={styles.productCard} key={key}><Link className={"pack "+styles.pack} href={detail(p)}><CatalogPhoto product={p} sizes={homepageCardSizes}/></Link>
+          return <article className={styles.productCard} key={key}>
+            <Link className={"pack "+styles.pack+" "+styles.productPhotoMotion+" "+styles.photoBackdrop} href={detail(p)}
+              data-photo-tone={bonn ? picks.findIndex(([pickKey]) => pickKey === key) : undefined}>
+              <CatalogPhoto product={p} sizes={homepageCardSizes}/>
+            </Link>
             <h3><Link href={detail(p)}>{p.name}</Link></h3><div className="buy">
               {prices.length>0 && <strong>{prices.length>1?"ab ":""}{euro.format(Math.min(...prices)/100)}</strong>}
               <Link className={"primary "+styles.portion} href={detail(p)}>Jetzt auswählen <span className="ctaArrow" aria-hidden="true">→</span></Link></div></article>;
@@ -212,12 +221,14 @@ export default function MenuHome({products, footer}) {
       <TasteFinder products={products}/>
       {sundae && <section id="erdbeerpause" className={"content strawberryFeature "+styles.berrySection} aria-labelledby="erdbeer-title">
         <div className="strawberryPanel">
-          <img className="campaignPhoto" src="/images/erdbeerpause-eis-taxi.webp"
-            srcSet="/images/erdbeerpause-eis-taxi-480.webp 480w, /images/erdbeerpause-eis-taxi-768.webp 768w, /images/erdbeerpause-eis-taxi.webp 1254w"
+          <img className="campaignPhoto" src={bonn ? "/images/bonn-erdbeerpause-1254.webp" : "/images/erdbeerpause-eis-taxi.webp"}
+            srcSet={bonn
+              ? "/images/bonn-erdbeerpause-480.webp 480w, /images/bonn-erdbeerpause-768.webp 768w, /images/bonn-erdbeerpause-1254.webp 1254w"
+              : "/images/erdbeerpause-eis-taxi-480.webp 480w, /images/erdbeerpause-eis-taxi-768.webp 768w, /images/erdbeerpause-eis-taxi.webp 1254w"}
             sizes={featurePhotoSizes} alt="Eine Frau genießt einen Erdbeerbecher auf einer sonnigen Terrasse." width={1254} height={1254} loading="lazy"/>
           <div className="campaignCopy">
             <ScoopHeadline/>
-            <p>Vanilleeis, frische Erdbeeren, Sahne und hausgemachte Erdbeersauce.</p>
+            <p>{bonn ? "Gemischtes Eis, frische Erdbeeren, Sauce und Sahne." : "Vanilleeis, frische Erdbeeren, Sahne und hausgemachte Erdbeersauce."}</p>
             {!previewAvailable(sundae) && <p>Nur in der Erdbeersaison erhältlich.</p>}
             <Link className="primary" href={detail(sundae)}>Erdbeerbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
           </div>
@@ -225,8 +236,15 @@ export default function MenuHome({products, footer}) {
       </section>}
       <section id="lieferung" className={"content "+styles.split+" "+styles.waveSection+" "+styles.matchaWave}><div><h2>Eislieferung in Bonn.</h2>
         <p>Unser Eislieferservice in Bonn ist in Vorbereitung. In der Speisekarte kannst du schon jetzt Eisbecher, Spaghettieis und Getränke entdecken.</p>
-        <Link className="primary" href={deliveryFeature ? "/menue/getraenke" : "/menue"}>{deliveryFeature ? "Getränke entdecken" : "Zur Speisekarte"} <span className="ctaArrow" aria-hidden="true">→</span></Link></div>
-        <CatalogPhoto product={deliveryFeature} sizes={splitPhotoSizes}/></section>
+        <Link className="primary" href={bonn ? detail(deliveryFeature) : deliveryFeature ? "/menue/getraenke" : "/menue"}>
+          {deliveryFeature ? (bonn ? "Atom Waffel entdecken" : "Getränke entdecken") : "Zur Speisekarte"} <span className="ctaArrow" aria-hidden="true">→</span>
+        </Link></div>
+        {deliveryFeature && (bonn
+          ? <div className={styles.deliveryPhoto}>
+            <CatalogPhoto product={deliveryFeature} sizes="(max-width: 500px) 90vw, 390px"/>
+          </div>
+          : <CatalogPhoto product={deliveryFeature} sizes={splitPhotoSizes}/>)}
+      </section>
       <div className={styles.friendsSection}>
       <section ref={friendsSection} id="lieblingsmomente"
         className={"content "+styles.friends} aria-labelledby="friends-title">
@@ -235,9 +253,15 @@ export default function MenuHome({products, footer}) {
           <p>Ob mit Freunden oder Familie – für jeden ist ein Lieblingsbecher dabei.</p>
           <Link className="primary" href="/menue">Eisbecher entdecken <span className="ctaArrow" aria-hidden="true">→</span></Link>
         </div>
-        <img className={styles.friendsPhoto} data-reveal="photo" src="/images/eis-taxi-friends-v4.webp"
-          srcSet="/images/eis-taxi-friends-v4-480.webp 480w, /images/eis-taxi-friends-v4-768.webp 768w, /images/eis-taxi-friends-v4.webp 1254w" sizes={featurePhotoSizes}
-          alt="Eine Frau und zwei Männer genießen Cookies-Becher, Eisschokolade und Früchtebecher an einem kleinen Cafétisch im Freien."
+        <img className={styles.friendsPhoto} data-reveal="photo"
+          src={bonn ? "/images/bonn-lieblingsmomente-menu-1254.webp" : "/images/eis-taxi-friends-v4.webp"}
+          srcSet={bonn
+            ? "/images/bonn-lieblingsmomente-menu-480.webp 480w, /images/bonn-lieblingsmomente-menu-768.webp 768w, /images/bonn-lieblingsmomente-menu-1254.webp 1254w"
+            : "/images/eis-taxi-friends-v4-480.webp 480w, /images/eis-taxi-friends-v4-768.webp 768w, /images/eis-taxi-friends-v4.webp 1254w"}
+          sizes={featurePhotoSizes}
+          alt={bonn
+            ? "Drei Freunde genießen Spaghettieis, Eisschokolade und einen Erdbeerbecher am Cafétisch im Freien."
+            : "Eine Frau und zwei M?nner genießen Cookies-Becher, Eisschokolade und Früchtebecher an einem kleinen Cafétisch im Freien."}
           width={1254} height={1254} loading="lazy"/>
       </section>
       </div>

@@ -2,14 +2,15 @@
 import Link from "next/link";
 import {useState} from "react";
 import CatalogPhoto, {splitPhotoSizes} from "./CatalogPhoto";
-import {tastes} from "../lib/storefront-content.mjs";
+import {bonnContent, originalContent} from "../lib/storefront-content.mjs";
 import {productPath} from "../lib/menu-paths.mjs";
 import styles from "./MenuHome.module.css";
 
 const detail = product => product ? productPath(product.slug) : "/menue";
 export function TasteFinder({products}) {
   const byKey=new Map(products.map(p=>[p.key,p]));
-  const [taste,setTaste]=useState("desserts-01");
+  const {tastes} = products.some(p => p.key.startsWith("item-")) ? bonnContent : originalContent;
+  const [taste,setTaste]=useState(tastes.find(([key])=>byKey.has(key))?.[0]);
   const match=byKey.get(taste);
   return (<section id="geschmacksfinder" className={"content "+styles.split+" "+styles.waveSection}><div><div className="eyebrow">Geschmacksfinder</div><h2>Worauf hast du Lust?</h2>
         <div className={`filters ${styles.tasteFilters}`}>

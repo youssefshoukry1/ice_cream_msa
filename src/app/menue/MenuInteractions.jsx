@@ -18,9 +18,9 @@ export function ProductOptions({products}) {
   const [flavors,setFlavors]=useState([]);
   const [extras,setExtras]=useState({});
   const [noCream,setNoCream]=useState(false);
-  const availableFlavors=products.filter(f=>f.primary==="eissorten" && previewAvailable(f));
+  const availableFlavors=p.key.startsWith("item-") ? (p.portionFlavors?.length ? p.portionFlavors : p.scoopFlavors ?? []).map(name=>({name,key:name})) : products.filter(f=>f.primary==="eissorten" && previewAvailable(f));
   const portion=p.variants?.find(v=>v._key===variant);
-  const chosen=Array.from({length:flavorCount(p,portion)},(_,i)=>flavors[i] || availableFlavors[0]?.key || "");
+  const chosen=Array.from({length:flavorCount(p,portion,option)},(_,i)=>flavors[i] || availableFlavors[0]?.key || "");
   const selection={product:p.key,variant,option,noCream,flavors:chosen,extras:Object.entries(extras)
     .filter(([,v])=>v).sort().map(([group,v])=>({group,variant:v}))};
   const price=resolveSelection(products,selection);

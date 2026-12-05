@@ -15,8 +15,8 @@ function Product({product, options}) {
   return <div className={styles.detail}><CatalogPhoto product={product} sizes={productPhotoSizes} priority="high"/><div>
     <Link href={collectionPath(product.primary)}>← Zur Kollektion</Link><h1>{product.name}</h1>
     <p>{product.description}</p><p>{[...(product.marks||[]),product.note].filter(Boolean).join(" · ")}</p>
-    <details><summary>{product.hasShortDescription ? "Zutaten & Allergene" : "Zutatenhinweise · Nummern der Speisekarte"}</summary>
-      {product.hasShortDescription ? <p>Die Angaben zu Zutaten und Allergenen werden derzeit geprüft.</p> : <>
+    <details><summary>{(product.hasShortDescription || product.key.startsWith("item-")) ? "Zutaten & Allergene" : "Zutatenhinweise · Nummern der Speisekarte"}</summary>
+      {(product.hasShortDescription || product.key.startsWith("item-")) ? <p>Die Angaben zu Zutaten und Allergenen werden derzeit geprüft.</p> : <>
         <p>1 Soja / Sojaspuren, 2 mit Lactose, 3 mit Ei, 4 mit Haselnüssen, 5 mit Gluten, 9 mit Koffein,
         11 mit Sulfiten, 13 mit Alkohol, 14 mit Farbstoff, 15 mit Walnüssen, 16 mit Cashewkerne,
         17 mit Pistazien, 18 mit Erdnüssen, 19 mit Mandeln, 20 mit Paranüssen, 24 mit Süßungsmittel.</p>

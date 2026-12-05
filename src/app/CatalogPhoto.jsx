@@ -12,9 +12,14 @@ export default function CatalogPhoto({product, sizes, priority, alt, ...imagePro
   const candidates = [...imageWidths.filter(size => size < limit), limit];
   const imageUrl = size => `${product.image}?w=${size}&auto=format`;
 
+  const placeholder = product.image.startsWith("/images/bonn-placeholders/");
+  const src = placeholder ? product.image.replace(/\.webp$/, "-320.webp") : imageUrl(Math.min(640, limit));
+  const srcSet = placeholder ? `${src} 320w, ${product.image} 960w` :
+    candidates.map(size => `${imageUrl(size)} ${size}w`).join(", ");
+
   return <img
-    src={imageUrl(Math.min(640, limit))}
-    srcSet={candidates.map(size => `${imageUrl(size)} ${size}w`).join(", ")}
+    src={src}
+    srcSet={srcSet}
     sizes={sizes}
     width={width}
     height={height}

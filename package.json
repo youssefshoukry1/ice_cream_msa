@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "preview:bonn": "node --env-file-if-exists=studio/.env.local scripts/preview-bonn.mjs",
     "build": "next build",
     "start": "next start",
     "check:sanity": "node --conditions=react-server --env-file-if-exists=.env.local scripts/check-sanity.mjs",

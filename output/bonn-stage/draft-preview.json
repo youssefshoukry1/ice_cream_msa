@@ -1,0 +1,5427 @@
+[
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-waffeln",
+      "name": "Waffeln",
+      "slug": {
+        "_type": "slug",
+        "current": "waffeln"
+      },
+      "position": 1
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-crepes",
+      "name": "Crêpes",
+      "slug": {
+        "_type": "slug",
+        "current": "crepes"
+      },
+      "position": 2
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-mini-pancakes",
+      "name": "Mini Pancakes",
+      "slug": {
+        "_type": "slug",
+        "current": "mini-pancakes"
+      },
+      "position": 3
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-eissorten-portionen",
+      "name": "Eissorten & Portionen",
+      "slug": {
+        "_type": "slug",
+        "current": "eissorten-portionen"
+      },
+      "position": 4
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-kinderbecher",
+      "name": "Kinderbecher",
+      "slug": {
+        "_type": "slug",
+        "current": "kinderbecher"
+      },
+      "position": 5
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-eisbecher",
+      "name": "Eisbecher",
+      "slug": {
+        "_type": "slug",
+        "current": "eisbecher"
+      },
+      "position": 6
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-joghurtbecher",
+      "name": "Joghurtbecher",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurtbecher"
+      },
+      "position": 7
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-spaghetti-eis",
+      "name": "Spaghetti Eis",
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-eis"
+      },
+      "position": 8
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-eisgetranke",
+      "name": "Eisgetränke",
+      "slug": {
+        "_type": "slug",
+        "current": "eisgetranke"
+      },
+      "position": 9
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-heissgetranke",
+      "name": "Heißgetränke",
+      "slug": {
+        "_type": "slug",
+        "current": "heissgetranke"
+      },
+      "position": 10
+    }
+  },
+  {
+    "document": {
+      "_type": "menuCollection",
+      "_id": "drafts.bonn-v1-collection-erfrischungsgetranke",
+      "name": "Erfrischungsgetränke",
+      "slug": {
+        "_type": "slug",
+        "current": "erfrischungsgetranke"
+      },
+      "position": 11
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-1-1",
+      "name": "KING WAFFEL",
+      "slug": {
+        "_type": "slug",
+        "current": "king-waffel-1-1"
+      },
+      "source": "S. 1.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 1,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r1-1",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r1-1",
+          "source": "1.1",
+          "name": "KING WAFFEL",
+          "role": "Product · featured",
+          "printedPrice": "7,90",
+          "sourceNote": "King Waffel mit frischen Früchten und geschmolzener Schokolade. Bestseller."
+        }
+      ],
+      "description": "King Waffel mit frischen Früchten und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-1-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-2-1",
+      "name": "ATOM WAFFEL",
+      "slug": {
+        "_type": "slug",
+        "current": "atom-waffel-2-1"
+      },
+      "source": "S. 2.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 2,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r2-1",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r2-1",
+          "source": "2.1",
+          "name": "ATOM WAFFEL",
+          "role": "Product · featured",
+          "printedPrice": "7,90",
+          "sourceNote": "Atom Waffel mit saisonalem Obst und geschmolzener Schokolade. Bestseller."
+        }
+      ],
+      "description": "Atom Waffel mit saisonalem Obst und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-2-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-4-1",
+      "name": "BANANA SPLIT WAFFEL",
+      "slug": {
+        "_type": "slug",
+        "current": "banana-split-waffel-4-1"
+      },
+      "source": "S. 4.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 3,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r4-1",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r4-1",
+          "source": "4.1",
+          "name": "BANANA SPLIT WAFFEL",
+          "role": "Product · featured",
+          "printedPrice": "8,90",
+          "sourceNote": "Banana Split Waffel mit gemischtem Eis, Sahne, Banane und geschmolzener Schokolade. Bestseller."
+        }
+      ],
+      "description": "Banana Split Waffel mit gemischtem Eis, Sahne, Banane und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-4-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-6-1",
+      "name": "EIS WAFFEL",
+      "slug": {
+        "_type": "slug",
+        "current": "eis-waffel-6-1"
+      },
+      "source": "S. 6.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 4,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r6-1",
+          "label": "Portion",
+          "priceCents": 730
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r6-1",
+          "source": "6.1",
+          "name": "EIS WAFFEL",
+          "role": "Product · featured",
+          "printedPrice": "7,30",
+          "sourceNote": "Eis Waffel mit gemischtem Eis, frischen Früchten und geschmolzener Schokolade."
+        }
+      ],
+      "description": "Eis Waffel mit gemischtem Eis, frischen Früchten und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-6-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-7-1",
+      "name": "BELGIUM WAFFEL",
+      "slug": {
+        "_type": "slug",
+        "current": "belgium-waffel-7-1"
+      },
+      "source": "S. 7.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 5,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r7-1",
+          "label": "Portion",
+          "priceCents": 670
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r7-1",
+          "source": "7.1",
+          "name": "BELGIUM WAFFEL",
+          "role": "Product · featured",
+          "printedPrice": "6,70",
+          "sourceNote": "Belgium Waffel mit frischem Obst und geschmolzener Schokolade."
+        }
+      ],
+      "description": "Belgium Waffel mit frischem Obst und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-7-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-12-1",
+      "name": "Bubble Erdbeer",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-erdbeer-12-1"
+      },
+      "source": "S. 12.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 6,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r12-1",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r12-1",
+          "source": "12.1",
+          "name": "Bubble Erdbeer",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "Bestseller"
+        }
+      ]
+    },
+    "imageFile": "bonn-12-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-12-2",
+      "name": "Bubble Schoko",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-schoko-12-2"
+      },
+      "source": "S. 12.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 7,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r12-2",
+          "label": "Portion",
+          "priceCents": 690
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r12-2",
+          "source": "12.2",
+          "name": "Bubble Schoko",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-12-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-12-3",
+      "name": "Bubble Frucht",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-frucht-12-3"
+      },
+      "source": "S. 12.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 8,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r12-3",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r12-3",
+          "source": "12.3",
+          "name": "Bubble Frucht",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-12-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-13-1",
+      "name": "Bubble Oreo",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-oreo-13-1"
+      },
+      "source": "S. 13.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 9,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r13-1",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r13-1",
+          "source": "13.1",
+          "name": "Bubble Oreo",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "Bestseller"
+        }
+      ]
+    },
+    "imageFile": "bonn-13-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-13-2",
+      "name": "Kinder Riegel",
+      "slug": {
+        "_type": "slug",
+        "current": "kinder-riegel-13-2"
+      },
+      "source": "S. 13.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 10,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r13-2",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r13-2",
+          "source": "13.2",
+          "name": "Kinder Riegel",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "Bestseller"
+        }
+      ]
+    },
+    "imageFile": "bonn-13-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-13-3",
+      "name": "Bubble Lotus",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-lotus-13-3"
+      },
+      "source": "S. 13.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 11,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r13-3",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r13-3",
+          "source": "13.3",
+          "name": "Bubble Lotus",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "Bestseller"
+        }
+      ]
+    },
+    "imageFile": "bonn-13-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-14-1",
+      "name": "Bubble Toffifee",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-toffifee-14-1"
+      },
+      "source": "S. 14.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 12,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r14-1",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r14-1",
+          "source": "14.1",
+          "name": "Bubble Toffifee",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "Bestseller"
+        }
+      ]
+    },
+    "imageFile": "bonn-14-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-14-2",
+      "name": "Bubble Giotto",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-giotto-14-2"
+      },
+      "source": "S. 14.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 13,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r14-2",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r14-2",
+          "source": "14.2",
+          "name": "Bubble Giotto",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-14-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-14-3",
+      "name": "Bubble Spaghetti Eis",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-spaghetti-eis-14-3"
+      },
+      "source": "S. 14.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 14,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r14-3",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r14-3",
+          "source": "14.3",
+          "name": "Bubble Spaghetti Eis",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "Bestseller"
+        }
+      ]
+    },
+    "imageFile": "bonn-14-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-15-1",
+      "name": "Bubble Kinder",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-kinder-15-1"
+      },
+      "source": "S. 15.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 15,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r15-1",
+          "label": "Portion",
+          "priceCents": 690
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r15-1",
+          "source": "15.1",
+          "name": "Bubble Kinder",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-15-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-15-2",
+      "name": "Bubble Krokant",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-krokant-15-2"
+      },
+      "source": "S. 15.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 16,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r15-2",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r15-2",
+          "source": "15.2",
+          "name": "Bubble Krokant",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-15-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-15-3",
+      "name": "Bubble Nuss",
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-nuss-15-3"
+      },
+      "source": "S. 15.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 17,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r15-3",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r15-3",
+          "source": "15.3",
+          "name": "Bubble Nuss",
+          "role": "Product · Bubble Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-15-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-16-1",
+      "name": "Kirschen",
+      "slug": {
+        "_type": "slug",
+        "current": "kirschen-16-1"
+      },
+      "source": "S. 16.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 18,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r16-1",
+          "label": "Portion",
+          "priceCents": 690
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r16-1",
+          "source": "16.1",
+          "name": "Kirschen",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-16-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-16-2",
+      "name": "Früchte",
+      "slug": {
+        "_type": "slug",
+        "current": "fruchte-16-2"
+      },
+      "source": "S. 16.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 19,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r16-2",
+          "label": "Portion",
+          "priceCents": 850
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r16-2",
+          "source": "16.2",
+          "name": "Früchte",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "8,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-16-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-16-3",
+      "name": "Amaretto",
+      "slug": {
+        "_type": "slug",
+        "current": "amaretto-16-3"
+      },
+      "source": "S. 16.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 20,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r16-3",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r16-3",
+          "source": "16.3",
+          "name": "Amaretto",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-16-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-16-4",
+      "name": "Krokant",
+      "slug": {
+        "_type": "slug",
+        "current": "krokant-16-4"
+      },
+      "source": "S. 16.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 21,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r16-4",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r16-4",
+          "source": "16.4",
+          "name": "Krokant",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-16-4-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-16-5",
+      "name": "Schoko",
+      "slug": {
+        "_type": "slug",
+        "current": "schoko-16-5"
+      },
+      "source": "S. 16.5",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 22,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r16-5",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r16-5",
+          "source": "16.5",
+          "name": "Schoko",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-16-5-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-16-6",
+      "name": "Oreo",
+      "slug": {
+        "_type": "slug",
+        "current": "oreo-16-6"
+      },
+      "source": "S. 16.6",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 23,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r16-6",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r16-6",
+          "source": "16.6",
+          "name": "Oreo",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-16-6-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-17-1",
+      "name": "Amarena",
+      "slug": {
+        "_type": "slug",
+        "current": "amarena-17-1"
+      },
+      "source": "S. 17.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 24,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r17-1",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r17-1",
+          "source": "17.1",
+          "name": "Amarena",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-17-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-17-2",
+      "name": "Italia",
+      "slug": {
+        "_type": "slug",
+        "current": "italia-17-2"
+      },
+      "source": "S. 17.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 25,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r17-2",
+          "label": "Portion",
+          "priceCents": 950
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r17-2",
+          "source": "17.2",
+          "name": "Italia",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "9,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-17-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-17-3",
+      "name": "Banane",
+      "slug": {
+        "_type": "slug",
+        "current": "banane-17-3"
+      },
+      "source": "S. 17.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 26,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r17-3",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r17-3",
+          "source": "17.3",
+          "name": "Banane",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-17-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-17-4",
+      "name": "Erdbeer",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-17-4"
+      },
+      "source": "S. 17.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-waffeln",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 27,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r17-4",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r17-4",
+          "source": "17.4",
+          "name": "Erdbeer",
+          "role": "Product · Classic Waffle",
+          "printedPrice": "7,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-17-4-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-3-1",
+      "name": "OREO CREPE",
+      "slug": {
+        "_type": "slug",
+        "current": "oreo-crepe-3-1"
+      },
+      "source": "S. 3.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 28,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r3-1",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r3-1",
+          "source": "3.1",
+          "name": "OREO CREPE",
+          "role": "Product",
+          "printedPrice": "7,90",
+          "sourceNote": "Oreo Crepe gefüllt mit Sahne, saisonalen Früchten, Banane, Kiwi, Oreo und geschmolzener Schokolade."
+        }
+      ],
+      "description": "Oreo Crepe gefüllt mit Sahne, saisonalen Früchten, Banane, Kiwi, Oreo und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-3-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-18-1",
+      "name": "Crêpe Erdbeer",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-erdbeer-18-1"
+      },
+      "source": "S. 18.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 29,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r18-1",
+          "label": "Portion",
+          "priceCents": 650
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r18-1",
+          "source": "18.1",
+          "name": "Crêpe Erdbeer",
+          "role": "Product",
+          "printedPrice": "6,50",
+          "sourceNote": "Vanilleeis, Erdbeeren und Erdbeersoße nach Saison."
+        }
+      ],
+      "description": "Vanilleeis, Erdbeeren und Erdbeersoße nach Saison."
+    },
+    "imageFile": "bonn-18-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-18-2",
+      "name": "Crêpe Schoko",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-schoko-18-2"
+      },
+      "source": "S. 18.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 30,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r18-2",
+          "label": "Portion",
+          "priceCents": 550
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r18-2",
+          "source": "18.2",
+          "name": "Crêpe Schoko",
+          "role": "Product",
+          "printedPrice": "5,50",
+          "sourceNote": "Vanilleeis, Nutella, gehackte Haselnüsse und Puderzucker."
+        }
+      ],
+      "description": "Vanilleeis, Nutella, gehackte Haselnüsse und Puderzucker."
+    },
+    "imageFile": "bonn-18-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-18-3",
+      "name": "Crêpe Waldbeere",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-waldbeere-18-3"
+      },
+      "source": "S. 18.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 31,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r18-3",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r18-3",
+          "source": "18.3",
+          "name": "Crêpe Waldbeere",
+          "role": "Product",
+          "printedPrice": "7,50",
+          "sourceNote": "Vanilleeis, Waldbeeren, Puderzucker und Waldbeerensoße."
+        }
+      ],
+      "description": "Vanilleeis, Waldbeeren, Puderzucker und Waldbeerensoße."
+    },
+    "imageFile": "bonn-18-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-18-4",
+      "name": "Crêpe Tutti Frutti",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-tutti-frutti-18-4"
+      },
+      "source": "S. 18.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 32,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r18-4",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r18-4",
+          "source": "18.4",
+          "name": "Crêpe Tutti Frutti",
+          "role": "Product",
+          "printedPrice": "7,50",
+          "sourceNote": "Vanilleeis, frische Erdbeeren, Kiwi, Bananen, Puderzucker und Kiwisoße."
+        }
+      ],
+      "description": "Vanilleeis, frische Erdbeeren, Kiwi, Bananen, Puderzucker und Kiwisoße."
+    },
+    "imageFile": "bonn-18-4-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-19-1",
+      "name": "Crêpe Caramello",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-caramello-19-1"
+      },
+      "source": "S. 19.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 33,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r19-1",
+          "label": "Portion",
+          "priceCents": 650
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r19-1",
+          "source": "19.1",
+          "name": "Crêpe Caramello",
+          "role": "Product",
+          "printedPrice": "6,50",
+          "sourceNote": "Vanilleeis, Krokantstreusel, Puderzucker und Karamelsoße."
+        }
+      ],
+      "description": "Vanilleeis, Krokantstreusel, Puderzucker und Karamelsoße."
+    },
+    "imageFile": "bonn-19-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-19-2",
+      "name": "Crêpe Schoko-Banane",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-schoko-banane-19-2"
+      },
+      "source": "S. 19.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 34,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r19-2",
+          "label": "Portion",
+          "priceCents": 650
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r19-2",
+          "source": "19.2",
+          "name": "Crêpe Schoko-Banane",
+          "role": "Product",
+          "printedPrice": "6,50",
+          "sourceNote": "Vanilleeis, frische Bananenscheiben, Puderzucker, Nutella und Schokosoße."
+        }
+      ],
+      "description": "Vanilleeis, frische Bananenscheiben, Puderzucker, Nutella und Schokosoße."
+    },
+    "imageFile": "bonn-19-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-19-3",
+      "name": "Crêpe Heiße Beeren",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-heisse-beeren-19-3"
+      },
+      "source": "S. 19.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 35,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r19-3",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r19-3",
+          "source": "19.3",
+          "name": "Crêpe Heiße Beeren",
+          "role": "Product",
+          "printedPrice": "7,50",
+          "sourceNote": "Vanilleeis, Waldbeeren, Puderzucker. Final sauce wording unclear."
+        }
+      ],
+      "description": "Vanilleeis, Waldbeeren, Puderzucker."
+    },
+    "imageFile": "bonn-19-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-19-4",
+      "name": "Crêpe mit Puderzucker & Zimt",
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-mit-puderzucker-zimt-19-4"
+      },
+      "source": "S. 19.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-crepes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 36,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r19-4",
+          "label": "Portion",
+          "priceCents": 450
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r19-4",
+          "source": "19.4",
+          "name": "Crêpe mit Puderzucker & Zimt",
+          "role": "Product",
+          "printedPrice": "4,50",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-19-4-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-5-1",
+      "name": "FRUITY MINI PANCAKE",
+      "slug": {
+        "_type": "slug",
+        "current": "fruity-mini-pancake-5-1"
+      },
+      "source": "S. 5.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-mini-pancakes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 37,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r5-1",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r5-1",
+          "source": "5.1",
+          "name": "FRUITY MINI PANCAKE",
+          "role": "Product",
+          "printedPrice": "7,50",
+          "sourceNote": "Fruity Mini Pancake mit saisonalen Früchten und geschmolzener Schokolade."
+        }
+      ],
+      "description": "Fruity Mini Pancake mit saisonalen Früchten und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-5-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-8-1",
+      "name": "MINI PANCAKE",
+      "slug": {
+        "_type": "slug",
+        "current": "mini-pancake-8-1"
+      },
+      "source": "S. 8.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-mini-pancakes",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 38,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r8-1",
+          "label": "Portion",
+          "priceCents": 630
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r8-1",
+          "source": "8.1",
+          "name": "MINI PANCAKE",
+          "role": "Product",
+          "printedPrice": "6,30",
+          "sourceNote": "Mini Pancake mit Puderzucker und geschmolzener Schokolade."
+        }
+      ],
+      "description": "Mini Pancake mit Puderzucker und geschmolzener Schokolade.",
+      "options": [
+        {
+          "_type": "object",
+          "_key": "extra-scoop",
+          "label": "Extra Kugel",
+          "priceCents": 180
+        }
+      ]
+    },
+    "imageFile": "bonn-8-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-9-1",
+      "name": "Eiskugel",
+      "slug": {
+        "_type": "slug",
+        "current": "eiskugel-9-1"
+      },
+      "source": "S. 9.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eissorten-portionen",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 39,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r9-1",
+          "label": "Schokolade",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-2",
+          "label": "Vanille",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-3",
+          "label": "Stracciatella",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-4",
+          "label": "Amarena",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-5",
+          "label": "Haselnuss",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-6",
+          "label": "Mokka",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-7",
+          "label": "Beethoven",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-8",
+          "label": "Pure Pistazie",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-9",
+          "label": "Salty Caramel",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-10",
+          "label": "Kirschstreusel",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-11",
+          "label": "Erdbeer",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-12",
+          "label": "Zitrone",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-13",
+          "label": "Banane",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-14",
+          "label": "Mango",
+          "priceCents": 180
+        },
+        {
+          "_type": "object",
+          "_key": "r9-15",
+          "label": "Bitterschokolade",
+          "priceCents": 180
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r9-1",
+          "source": "9.1",
+          "name": "Schokolade",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-2",
+          "source": "9.2",
+          "name": "Vanille",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-3",
+          "source": "9.3",
+          "name": "Stracciatella",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-4",
+          "source": "9.4",
+          "name": "Amarena",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-5",
+          "source": "9.5",
+          "name": "Haselnuss",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-6",
+          "source": "9.6",
+          "name": "Mokka",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-7",
+          "source": "9.7",
+          "name": "Beethoven",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis Spezial"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-8",
+          "source": "9.8",
+          "name": "Pure Pistazie",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis Spezial"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-9",
+          "source": "9.9",
+          "name": "Salty Caramel",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis Spezial"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-10",
+          "source": "9.10",
+          "name": "Kirschstreusel",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Milcheis Spezial"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-11",
+          "source": "9.11",
+          "name": "Erdbeer",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Fruchteis Vegan"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-12",
+          "source": "9.12",
+          "name": "Zitrone",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Fruchteis Vegan"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-13",
+          "source": "9.13",
+          "name": "Banane",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Fruchteis Vegan"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-14",
+          "source": "9.14",
+          "name": "Mango",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Fruchteis Vegan"
+        },
+        {
+          "_type": "object",
+          "_key": "r9-15",
+          "source": "9.15",
+          "name": "Bitterschokolade",
+          "role": "Single scoop · flavor",
+          "printedPrice": "1,80",
+          "sourceNote": "je Kugel · Fruchteis Vegan"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-1",
+      "name": "Eisportion",
+      "slug": {
+        "_type": "slug",
+        "current": "eisportion-20-1"
+      },
+      "source": "S. 20.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eissorten-portionen",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 40,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-1",
+          "label": "Kleine Portion",
+          "priceCents": 540
+        },
+        {
+          "_type": "object",
+          "_key": "r20-2",
+          "label": "Mittlere Portion",
+          "priceCents": 720
+        },
+        {
+          "_type": "object",
+          "_key": "r20-3",
+          "label": "Große Portion",
+          "priceCents": 900
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-1",
+          "source": "20.1",
+          "name": "Kleine Portion",
+          "role": "Portion · size",
+          "printedPrice": "5,40",
+          "sourceNote": "3 Kugeln"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-2",
+          "source": "20.2",
+          "name": "Mittlere Portion",
+          "role": "Portion · size",
+          "printedPrice": "7,20",
+          "sourceNote": "4 Kugeln"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-3",
+          "source": "20.3",
+          "name": "Große Portion",
+          "role": "Portion · size",
+          "printedPrice": "9,00",
+          "sourceNote": "5 Kugeln"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-4",
+          "source": "20.4",
+          "name": "Portion Sahne",
+          "role": "Portion · optional extra, scope pending",
+          "printedPrice": "1,80",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-5",
+          "source": "20.5",
+          "name": "Portion Sauce",
+          "role": "Portion · optional extra, scope pending",
+          "printedPrice": "1,80",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-6",
+          "source": "20.6",
+          "name": "Extra Streusel",
+          "role": "Portion · optional extra, scope pending",
+          "printedPrice": "1,80",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-7",
+          "source": "20.7",
+          "name": "Extra Likör",
+          "role": "Portion · optional extra, scope pending · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Price obscured / missing"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-8",
+          "source": "20.8",
+          "name": "Extra Früchte",
+          "role": "Portion · optional extra, scope pending",
+          "printedPrice": "3,20",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r20-9",
+          "source": "20.9",
+          "name": "Vanille",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-10",
+          "source": "20.10",
+          "name": "Schokolade",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-11",
+          "source": "20.11",
+          "name": "Amarena",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-12",
+          "source": "20.12",
+          "name": "Stracciatella",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-13",
+          "source": "20.13",
+          "name": "Haselnuss",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-14",
+          "source": "20.14",
+          "name": "Walnuss",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-15",
+          "source": "20.15",
+          "name": "Malaga",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-16",
+          "source": "20.16",
+          "name": "Mocca",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-17",
+          "source": "20.17",
+          "name": "Pistazie",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-18",
+          "source": "20.18",
+          "name": "Joghurt",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Milcheis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-19",
+          "source": "20.19",
+          "name": "Erdbeer",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-20",
+          "source": "20.20",
+          "name": "Himbeer",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-21",
+          "source": "20.21",
+          "name": "Zitrone",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-22",
+          "source": "20.22",
+          "name": "Heidelbeer",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-23",
+          "source": "20.23",
+          "name": "Ananas",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-24",
+          "source": "20.24",
+          "name": "Melone",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-25",
+          "source": "20.25",
+          "name": "Banane",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-26",
+          "source": "20.26",
+          "name": "Kiwi",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        },
+        {
+          "_type": "object",
+          "_key": "r20-27",
+          "source": "20.27",
+          "name": "Aprikose",
+          "role": "Portion · flavor",
+          "printedPrice": "—",
+          "sourceNote": "Fruchteis · Sortenliste, weitere Sorten nach Jahreszeit."
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-28",
+      "name": "Kinder Spaghetti Eis",
+      "slug": {
+        "_type": "slug",
+        "current": "kinder-spaghetti-eis-20-28"
+      },
+      "source": "S. 20.28",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-kinderbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 41,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-28",
+          "label": "Portion",
+          "priceCents": 590
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-28",
+          "source": "20.28",
+          "name": "Kinder Spaghetti Eis ¹",
+          "role": "Product",
+          "printedPrice": "5,90",
+          "sourceNote": "Eis mit Vanillegeschmack, Sahne, Schokolinsen und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, Sahne, Schokolinsen und Sahne."
+    },
+    "imageFile": "bonn-20-28-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-29",
+      "name": "Magic Mouse",
+      "slug": {
+        "_type": "slug",
+        "current": "magic-mouse-20-29"
+      },
+      "source": "S. 20.29",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-kinderbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 42,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-29",
+          "label": "Portion",
+          "priceCents": 590
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-29",
+          "source": "20.29",
+          "name": "Magic Mouse ¹",
+          "role": "Product",
+          "printedPrice": "5,90",
+          "sourceNote": "Gemischtes Eis, Schokolinsen, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Schokolinsen, Sauce und Sahne."
+    },
+    "imageFile": "bonn-20-29-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-30",
+      "name": "Pinocchio Eis",
+      "slug": {
+        "_type": "slug",
+        "current": "pinocchio-eis-20-30"
+      },
+      "source": "S. 20.30",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-kinderbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 43,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-30",
+          "label": "Portion",
+          "priceCents": 590
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-30",
+          "source": "20.30",
+          "name": "Pinocchio Eis ¹",
+          "role": "Product",
+          "printedPrice": "5,90",
+          "sourceNote": "Gemischtes Eis, Schokolinsen, Zuckerstreusel und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Schokolinsen, Zuckerstreusel und Sahne."
+    },
+    "imageFile": "bonn-20-30-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-31",
+      "name": "Schneemann",
+      "slug": {
+        "_type": "slug",
+        "current": "schneemann-20-31"
+      },
+      "source": "S. 20.31",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-kinderbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 44,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-31",
+          "label": "Portion",
+          "priceCents": 590
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-31",
+          "source": "20.31",
+          "name": "Schneemann ¹",
+          "role": "Product",
+          "printedPrice": "5,90",
+          "sourceNote": "Gemischtes Eis, Schokolinsen, Zuckerstreusel und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Schokolinsen, Zuckerstreusel und Sahne."
+    },
+    "imageFile": "bonn-20-31-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-32",
+      "name": "Amarenabecher",
+      "slug": {
+        "_type": "slug",
+        "current": "amarenabecher-20-32"
+      },
+      "source": "S. 20.32",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 45,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-32",
+          "label": "Portion",
+          "priceCents": 950
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-32",
+          "source": "20.32",
+          "name": "Amarenabecher ¹",
+          "role": "Product",
+          "printedPrice": "9,50",
+          "sourceNote": "Gemischtes Eis, Amarenakirschen, Amarena-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Amarenakirschen, Amarena-Sauce und Sahne."
+    },
+    "imageFile": "bonn-20-32-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-33",
+      "name": "Fruchtbecher",
+      "slug": {
+        "_type": "slug",
+        "current": "fruchtbecher-20-33"
+      },
+      "source": "S. 20.33",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 46,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-33",
+          "label": "Portion",
+          "priceCents": 950
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-33",
+          "source": "20.33",
+          "name": "Fruchtbecher",
+          "role": "Product",
+          "printedPrice": "9,50",
+          "sourceNote": "Gemischtes Eis, frisches Obst nach Saison, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, frisches Obst nach Saison, Sauce und Sahne."
+    },
+    "imageFile": "bonn-20-33-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-34",
+      "name": "Kiwi Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "kiwi-becher-20-34"
+      },
+      "source": "S. 20.34",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 47,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-34",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-34",
+          "source": "20.34",
+          "name": "Kiwi Becher ¹",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, frische Kiwi, Kiwi-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, frische Kiwi, Kiwi-Sauce und Sahne."
+    },
+    "imageFile": "bonn-20-34-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-20-35",
+      "name": "Bananensplit",
+      "slug": {
+        "_type": "slug",
+        "current": "bananensplit-20-35"
+      },
+      "source": "S. 20.35",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 48,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r20-35",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r20-35",
+          "source": "20.35",
+          "name": "Bananensplit",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Eis mit Vanillegeschmack, Banane, Schokostreusel, Schoko-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, Banane, Schokostreusel, Schoko-Sauce und Sahne."
+    },
+    "imageFile": "bonn-20-35-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-1",
+      "name": "Coppa Italia",
+      "slug": {
+        "_type": "slug",
+        "current": "coppa-italia-21-1"
+      },
+      "source": "S. 21.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 49,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-1",
+          "label": "Portion",
+          "priceCents": 950
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-1",
+          "source": "21.1",
+          "name": "Coppa Italia ¹",
+          "role": "Product",
+          "printedPrice": "9,50",
+          "sourceNote": "Gemischtes Eis, frische Erdbeeren, frische Kiwi, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, frische Erdbeeren, frische Kiwi, Sauce und Sahne."
+    },
+    "imageFile": "bonn-21-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-2",
+      "name": "Erdbeer Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-becher-21-2"
+      },
+      "source": "S. 21.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 50,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-2",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-2",
+          "source": "21.2",
+          "name": "Erdbeer Becher",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, frische Erdbeeren, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, frische Erdbeeren, Sauce und Sahne."
+    },
+    "imageFile": "bonn-21-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-6",
+      "name": "Erdbeer-Bananen Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-bananen-becher-21-6"
+      },
+      "source": "S. 21.6",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 51,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-6",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-6",
+          "source": "21.6",
+          "name": "Erdbeer-Bananen Becher",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, frische Erdbeeren, Bananenscheiben, Erdbeer-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, frische Erdbeeren, Bananenscheiben, Erdbeer-Sauce und Sahne."
+    },
+    "imageFile": "bonn-21-6-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-7",
+      "name": "Erdbeer-Schoko Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-schoko-becher-21-7"
+      },
+      "source": "S. 21.7",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 52,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-7",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-7",
+          "source": "21.7",
+          "name": "Erdbeer-Schoko Becher",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Eis mit Schokogeschmack, frische Erdbeeren, Schoko-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Schokogeschmack, frische Erdbeeren, Schoko-Sauce und Sahne."
+    },
+    "imageFile": "bonn-21-7-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-1",
+      "name": "Nuss Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "nuss-becher-22-1"
+      },
+      "source": "S. 22.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 53,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-1",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-1",
+          "source": "22.1",
+          "name": "Nuss Becher",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Nüsse, Nuss-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Nüsse, Nuss-Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-2",
+      "name": "Schoko-Mint-Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "schoko-mint-becher-22-2"
+      },
+      "source": "S. 22.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 54,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-2",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-2",
+          "source": "22.2",
+          "name": "Schoko-Mint-Becher ¹˒²˒³",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Schoko-Mint-Täfelchen, Schokostreusel, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Schoko-Mint-Täfelchen, Schokostreusel, Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-3",
+      "name": "Stracciatella Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "stracciatella-becher-22-3"
+      },
+      "source": "S. 22.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 55,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-3",
+          "label": "Portion",
+          "priceCents": 870
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-3",
+          "source": "22.3",
+          "name": "Stracciatella Becher ³",
+          "role": "Product",
+          "printedPrice": "8,70",
+          "sourceNote": "Eis mit Stracciatellageschmack, Schokostreusel, Schoko-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Stracciatellageschmack, Schokostreusel, Schoko-Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-4",
+      "name": "Hawaii Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "hawaii-becher-22-4"
+      },
+      "source": "S. 22.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 56,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-4",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-4",
+          "source": "22.4",
+          "name": "Hawaii Becher ¹",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, frische Ananas, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, frische Ananas, Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-4-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-5",
+      "name": "Krokant Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "krokant-becher-22-5"
+      },
+      "source": "S. 22.5",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 57,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-5",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-5",
+          "source": "22.5",
+          "name": "Krokant Becher ¹˒⁵",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Krokantstreusel, Eierlikör, Karamell-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Krokantstreusel, Eierlikör, Karamell-Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-5-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-6",
+      "name": "Schoko Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "schoko-becher-22-6"
+      },
+      "source": "S. 22.6",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 58,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-6",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-6",
+          "source": "22.6",
+          "name": "Schoko Becher ¹",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Schokostreusel, Schoko-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Schokostreusel, Schoko-Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-6-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-7",
+      "name": "Malaga Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "malaga-becher-22-7"
+      },
+      "source": "S. 22.7",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 59,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-7",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-7",
+          "source": "22.7",
+          "name": "Malaga Becher ⁵",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Rumrosinen, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Rumrosinen, Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-7-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-8",
+      "name": "Schwarzwald Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "schwarzwald-becher-22-8"
+      },
+      "source": "S. 22.8",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 60,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-8",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-8",
+          "source": "22.8",
+          "name": "Schwarzwald Becher ¹˒⁵",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Schattenmorellen, Kirschwasser, Schokostreusel, Schoko-Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Schattenmorellen, Kirschwasser, Schokostreusel, Schoko-Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-8-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-9",
+      "name": "Amaretto Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "amaretto-becher-22-9"
+      },
+      "source": "S. 22.9",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 61,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-9",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-9",
+          "source": "22.9",
+          "name": "Amaretto Becher ⁵",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Amarettolikör, Amarettini, Krokant, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Amarettolikör, Amarettini, Krokant, Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-9-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-22-10",
+      "name": "Mocca Becher",
+      "slug": {
+        "_type": "slug",
+        "current": "mocca-becher-22-10"
+      },
+      "source": "S. 22.10",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 62,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r22-10",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r22-10",
+          "source": "22.10",
+          "name": "Mocca Becher ⁴˒⁵",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Gemischtes Eis, Kaffee Likör, Mokkabohnen, Sauce und Sahne."
+        }
+      ],
+      "description": "Gemischtes Eis, Kaffee Likör, Mokkabohnen, Sauce und Sahne."
+    },
+    "imageFile": "bonn-22-10-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-5",
+      "name": "Joghurt Erdbeer",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-erdbeer-21-5"
+      },
+      "source": "S. 21.5",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 63,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-5",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-5",
+          "source": "21.5",
+          "name": "Joghurt Erdbeer",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Eis mit Joghurtgeschmack, Naturjoghurt, frische Erdbeeren und Erdbeer-Sauce."
+        }
+      ],
+      "description": "Eis mit Joghurtgeschmack, Naturjoghurt, frische Erdbeeren und Erdbeer-Sauce."
+    },
+    "imageFile": "bonn-21-5-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-1",
+      "name": "Joghurt Kiwi",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-kiwi-23-1"
+      },
+      "source": "S. 23.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 64,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-1",
+          "label": "Portion",
+          "priceCents": 860
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-1",
+          "source": "23.1",
+          "name": "Joghurt Kiwi ¹",
+          "role": "Product",
+          "printedPrice": "8,60",
+          "sourceNote": "Joghurteis, Naturjoghurt, frische Kiwi und Kiwi-Sauce."
+        }
+      ],
+      "description": "Joghurteis, Naturjoghurt, frische Kiwi und Kiwi-Sauce."
+    },
+    "imageFile": "bonn-23-1-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-2",
+      "name": "Joghurt Amarena",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-amarena-23-2"
+      },
+      "source": "S. 23.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 65,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-2",
+          "label": "Portion",
+          "priceCents": 860
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-2",
+          "source": "23.2",
+          "name": "Joghurt Amarena ¹",
+          "role": "Product",
+          "printedPrice": "8,60",
+          "sourceNote": "Joghurteis, Naturjoghurt, Amarenakirschen und Amarena-Sauce."
+        }
+      ],
+      "description": "Joghurteis, Naturjoghurt, Amarenakirschen und Amarena-Sauce."
+    },
+    "imageFile": "bonn-23-2-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-3",
+      "name": "Joghurt Spezial",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-spezial-23-3"
+      },
+      "source": "S. 23.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 66,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-3",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-3",
+          "source": "23.3",
+          "name": "Joghurt Spezial ¹",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Joghurteis, Naturjoghurt, frische Früchte, Erdbeer- und Kiwi-Sauce."
+        }
+      ],
+      "description": "Joghurteis, Naturjoghurt, frische Früchte, Erdbeer- und Kiwi-Sauce."
+    },
+    "imageFile": "bonn-23-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-4",
+      "name": "Joghurt Himbeer",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-himbeer-23-4"
+      },
+      "source": "S. 23.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 67,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-4",
+          "label": "Portion",
+          "priceCents": 880
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-4",
+          "source": "23.4",
+          "name": "Joghurt Himbeer ¹",
+          "role": "Product",
+          "printedPrice": "8,80",
+          "sourceNote": "Joghurteis, Naturjoghurt, Himbeeren und Waldfrucht-Sauce. Text only."
+        },
+        {
+          "_type": "object",
+          "_key": "r23-6",
+          "source": "23.6",
+          "name": "Aufpreis mit Sahne",
+          "role": "Optional cream · scope pending",
+          "printedPrice": "1,80",
+          "sourceNote": "Printed below Weitere Joghurt Träume. Confirm scope."
+        }
+      ],
+      "description": "Joghurteis, Naturjoghurt, Himbeeren und Waldfrucht-Sauce."
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-5",
+      "name": "Joghurt Sauerkirschen",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-sauerkirschen-23-5"
+      },
+      "source": "S. 23.5",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 68,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-5",
+          "label": "Portion",
+          "priceCents": 880
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-5",
+          "source": "23.5",
+          "name": "Joghurt Sauerkirschen ¹",
+          "role": "Product",
+          "printedPrice": "8,80",
+          "sourceNote": "Joghurteis, Naturjoghurt, Sauerkirschen und Waldfrucht-Sauce. Text only."
+        }
+      ],
+      "description": "Joghurteis, Naturjoghurt, Sauerkirschen und Waldfrucht-Sauce."
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-7",
+      "name": "Joghurt Bonito",
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-bonito-23-7"
+      },
+      "source": "S. 23.7",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-joghurtbecher",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 69,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-7",
+          "label": "Portion",
+          "priceCents": 880
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-7",
+          "source": "23.7",
+          "name": "Joghurt Bonito",
+          "role": "Product",
+          "printedPrice": "8,80",
+          "sourceNote": "Joghurteis, Naturjoghurt, frische Bananenscheiben und Schoko-Sauce."
+        }
+      ],
+      "description": "Joghurteis, Naturjoghurt, frische Bananenscheiben und Schoko-Sauce."
+    },
+    "imageFile": "bonn-23-7-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-8",
+      "name": "Spaghetti Eis",
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-eis-23-8"
+      },
+      "source": "S. 23.8",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-spaghetti-eis",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 70,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-8",
+          "label": "Portion",
+          "priceCents": 760
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-8",
+          "source": "23.8",
+          "name": "Spaghetti Eis ¹",
+          "role": "Product",
+          "printedPrice": "7,60",
+          "sourceNote": "Eis mit Vanillegeschmack, weiße Schokoraspel, Erdbeer-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, weiße Schokoraspel, Erdbeer-Sauce und Sahne."
+    },
+    "imageFile": "bonn-23-8-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-9",
+      "name": "Spaghetti Amarena",
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-amarena-23-9"
+      },
+      "source": "S. 23.9",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-spaghetti-eis",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 71,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-9",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-9",
+          "source": "23.9",
+          "name": "Spaghetti Amarena ¹",
+          "role": "Product",
+          "printedPrice": "7,90",
+          "sourceNote": "Eis mit Vanillegeschmack, Amarenakirschen, weiße Schokoraspel, Amarena-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, Amarenakirschen, weiße Schokoraspel, Amarena-Sauce und Sahne."
+    },
+    "imageFile": "bonn-23-9-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-10",
+      "name": "Spaghetti Carbonara",
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-carbonara-23-10"
+      },
+      "source": "S. 23.10",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-spaghetti-eis",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 72,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-10",
+          "label": "Portion",
+          "priceCents": 840
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-10",
+          "source": "23.10",
+          "name": "Spaghetti Carbonara ¹˒⁵",
+          "role": "Product",
+          "printedPrice": "8,40",
+          "sourceNote": "Eis mit Vanillegeschmack, Nüsse der Saison, weiße Schokoraspel, Eierlikör und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, Nüsse der Saison, weiße Schokoraspel, Eierlikör und Sahne."
+    },
+    "imageFile": "bonn-23-10-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-23-11",
+      "name": "Spaghetti Schoko",
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-schoko-23-11"
+      },
+      "source": "S. 23.11",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-spaghetti-eis",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 73,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r23-11",
+          "label": "Portion",
+          "priceCents": 710
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r23-11",
+          "source": "23.11",
+          "name": "Spaghetti Schoko ¹",
+          "role": "Product",
+          "printedPrice": "7,10",
+          "sourceNote": "Eis mit Vanillegeschmack, weiße Schokoraspel, Schoko-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, weiße Schokoraspel, Schoko-Sauce und Sahne."
+    },
+    "imageFile": "bonn-23-11-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-10-1",
+      "name": "Eisschokolade",
+      "slug": {
+        "_type": "slug",
+        "current": "eisschokolade-10-1"
+      },
+      "source": "S. 10.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 74,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r10-1",
+          "label": "Eisschokolade gross",
+          "priceCents": 690
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r10-1",
+          "source": "10.1",
+          "name": "Eisschokolade gross",
+          "role": "Drink · large size",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-11",
+          "source": "24.11",
+          "name": "Eisschokolade, klein",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Eis mit Vanillegeschmack, Kakao, Schoko-Sauce und Sahne."
+        },
+        {
+          "_type": "object",
+          "_key": "r24-12",
+          "source": "24.12",
+          "name": "Eisschokolade, groß",
+          "role": "Same large size as p. 10",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-10-1-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-10-2",
+      "name": "Milchshake",
+      "slug": {
+        "_type": "slug",
+        "current": "milchshake-10-2"
+      },
+      "source": "S. 10.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 75,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r10-2",
+          "label": "Milchshake gross",
+          "priceCents": 690
+        },
+        {
+          "_type": "object",
+          "_key": "r24-2",
+          "label": "Milchshake mit Sahne",
+          "priceCents": 740
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r10-2",
+          "source": "10.2",
+          "name": "Milchshake gross",
+          "role": "Drink · large size",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-1",
+          "source": "24.1",
+          "name": "Milchshake",
+          "role": "Drink · printed variant · compare p. 10 row 2",
+          "printedPrice": "6,90",
+          "sourceNote": "Milch und Eissorten nach Wahl"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-2",
+          "source": "24.2",
+          "name": "Milchshake mit Sahne",
+          "role": "Drink · printed variant",
+          "printedPrice": "7,40",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-3",
+          "source": "24.3",
+          "name": "Riesen Milchshake",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-4",
+          "source": "24.4",
+          "name": "Riesen Milchshake mit Sahne",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-10-2-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-10-3",
+      "name": "Eiskaffee",
+      "slug": {
+        "_type": "slug",
+        "current": "eiskaffee-10-3"
+      },
+      "source": "S. 10.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 76,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r10-3",
+          "label": "Eiskaffee gross",
+          "priceCents": 690
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r10-3",
+          "source": "10.3",
+          "name": "Eiskaffee gross",
+          "role": "Drink · large size",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-9",
+          "source": "24.9",
+          "name": "Eiskaffee, klein ⁴",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Eis mit Vanillegeschmack, Kaffee, Mokkabohnen und Sahne."
+        },
+        {
+          "_type": "object",
+          "_key": "r24-10",
+          "source": "24.10",
+          "name": "Eiskaffee, groß ⁴",
+          "role": "Same large size as p. 10",
+          "printedPrice": "6,90",
+          "sourceNote": "—"
+        }
+      ]
+    },
+    "imageFile": "bonn-10-3-528.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-3",
+      "name": "Erdbeer Prosecco",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-prosecco-21-3"
+      },
+      "source": "S. 21.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 77,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-3",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-3",
+          "source": "21.3",
+          "name": "Erdbeer Prosecco ²",
+          "role": "Product · sold out",
+          "printedPrice": "8,90",
+          "sourceNote": "Ausverkauft. Eis mit Zitronengeschmack, frische Erdbeeren, Erdbeer-Sauce und Prosecco."
+        }
+      ],
+      "availabilityNote": "Ausverkauft",
+      "description": "Eis mit Zitronengeschmack, frische Erdbeeren, Erdbeer-Sauce und Prosecco."
+    },
+    "imageFile": "bonn-21-3-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-4",
+      "name": "Erdbeer-Orangensaft",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-orangensaft-21-4"
+      },
+      "source": "S. 21.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 78,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-4",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-4",
+          "source": "21.4",
+          "name": "Erdbeer-Orangensaft",
+          "role": "Product",
+          "printedPrice": "8,90",
+          "sourceNote": "Eis mit Vanillegeschmack, Orangensaft, frische Erdbeeren, Erdbeer-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, Orangensaft, frische Erdbeeren, Erdbeer-Sauce und Sahne."
+    },
+    "imageFile": "bonn-21-4-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-8",
+      "name": "Erdbeer Frappé",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-frappe-21-8"
+      },
+      "source": "S. 21.8",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 79,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-8",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-8",
+          "source": "21.8",
+          "name": "Erdbeer Frappé",
+          "role": "Product",
+          "printedPrice": "7,90",
+          "sourceNote": "Eis, Erdbeer-Sauce, frische Erdbeeren gemixt."
+        }
+      ],
+      "description": "Eis, Erdbeer-Sauce, frische Erdbeeren gemixt."
+    },
+    "imageFile": "bonn-21-8-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-21-9",
+      "name": "Erdbeer Milch",
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-milch-21-9"
+      },
+      "source": "S. 21.9",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 80,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r21-9",
+          "label": "Portion",
+          "priceCents": 790
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r21-9",
+          "source": "21.9",
+          "name": "Erdbeer Milch",
+          "role": "Product",
+          "printedPrice": "7,90",
+          "sourceNote": "Eis, Erdbeer-Sauce, frische Erdbeeren und Milch gemixt, mit Sahne."
+        }
+      ],
+      "description": "Eis, Erdbeer-Sauce, frische Erdbeeren und Milch gemixt, mit Sahne."
+    },
+    "imageFile": "bonn-21-9-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-5",
+      "name": "Flipper",
+      "slug": {
+        "_type": "slug",
+        "current": "flipper-24-5"
+      },
+      "source": "S. 24.5",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 81,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-5",
+          "label": "Portion",
+          "priceCents": 690
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-5",
+          "source": "24.5",
+          "name": "Flipper",
+          "role": "Product",
+          "printedPrice": "6,90",
+          "sourceNote": "Eis mit Vanillegeschmack, Orangensaft und Erdbeer-Sauce."
+        }
+      ],
+      "description": "Eis mit Vanillegeschmack, Orangensaft und Erdbeer-Sauce."
+    },
+    "imageFile": "bonn-24-5-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-6",
+      "name": "Fragosolo",
+      "slug": {
+        "_type": "slug",
+        "current": "fragosolo-24-6"
+      },
+      "source": "S. 24.6",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 82,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-6",
+          "label": "Portion",
+          "priceCents": 750
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-6",
+          "source": "24.6",
+          "name": "Fragosolo",
+          "role": "Product",
+          "printedPrice": "7,50",
+          "sourceNote": "Eis mit Zitronen- und Erdbeergeschmack, frischer Joghurt, Erdbeer-Sauce und Sahne."
+        }
+      ],
+      "description": "Eis mit Zitronen- und Erdbeergeschmack, frischer Joghurt, Erdbeer-Sauce und Sahne."
+    },
+    "imageFile": "bonn-24-6-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-7",
+      "name": "Prosecco Zitrone",
+      "slug": {
+        "_type": "slug",
+        "current": "prosecco-zitrone-24-7"
+      },
+      "source": "S. 24.7",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 83,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-7",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-7",
+          "source": "24.7",
+          "name": "Prosecco Zitrone ²",
+          "role": "Product · sold out",
+          "printedPrice": "8,90",
+          "sourceNote": "Ausverkauft. Mit Zitroneneis."
+        }
+      ],
+      "availabilityNote": "Ausverkauft",
+      "description": "Mit Zitroneneis."
+    },
+    "imageFile": "bonn-24-7-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-8",
+      "name": "Prosecco Orange",
+      "slug": {
+        "_type": "slug",
+        "current": "prosecco-orange-24-8"
+      },
+      "source": "S. 24.8",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-eisgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 84,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-8",
+          "label": "Portion",
+          "priceCents": 890
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-8",
+          "source": "24.8",
+          "name": "Prosecco Orange ²",
+          "role": "Product · sold out",
+          "printedPrice": "8,90",
+          "sourceNote": "Ausverkauft. Mit Zitroneneis und Orangensaft."
+        }
+      ],
+      "availabilityNote": "Ausverkauft",
+      "description": "Mit Zitroneneis und Orangensaft."
+    },
+    "imageFile": "bonn-24-8-264.webp"
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-1",
+      "name": "Espresso",
+      "slug": {
+        "_type": "slug",
+        "current": "espresso-11-1"
+      },
+      "source": "S. 11.1",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 85,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-1",
+          "label": "Portion",
+          "priceCents": 270
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-1",
+          "source": "11.1",
+          "name": "Espresso",
+          "role": "Product",
+          "printedPrice": "2,70",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-13",
+          "source": "24.13",
+          "name": "Espresso ⁴",
+          "role": "Same listing as p. 11 row 1",
+          "printedPrice": "2,70",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-2",
+      "name": "Espresso Macchiato",
+      "slug": {
+        "_type": "slug",
+        "current": "espresso-macchiato-11-2"
+      },
+      "source": "S. 11.2",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 86,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-2",
+          "label": "Portion",
+          "priceCents": 390
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-2",
+          "source": "11.2",
+          "name": "Espresso Macchiato",
+          "role": "Product",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-3",
+      "name": "Doppelten Espresso",
+      "slug": {
+        "_type": "slug",
+        "current": "doppelten-espresso-11-3"
+      },
+      "source": "S. 11.3",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 87,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-3",
+          "label": "Portion",
+          "priceCents": 490
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-3",
+          "source": "11.3",
+          "name": "Doppelten Espresso",
+          "role": "Product",
+          "printedPrice": "4,90",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-4",
+      "name": "Kaffee",
+      "slug": {
+        "_type": "slug",
+        "current": "kaffee-11-4"
+      },
+      "source": "S. 11.4",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 88,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-4",
+          "label": "Portion",
+          "priceCents": 280
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-4",
+          "source": "11.4",
+          "name": "Kaffee",
+          "role": "Product",
+          "printedPrice": "2,80",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-15",
+          "source": "24.15",
+          "name": "Tasse Kaffee ⁴",
+          "role": "Same listing as p. 11 row 4",
+          "printedPrice": "2,80",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-5",
+      "name": "Kaffee koffeinfrei",
+      "slug": {
+        "_type": "slug",
+        "current": "kaffee-koffeinfrei-11-5"
+      },
+      "source": "S. 11.5",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 89,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-5",
+          "label": "Portion",
+          "priceCents": 290
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-5",
+          "source": "11.5",
+          "name": "Kaffee koffeinfrei",
+          "role": "Product",
+          "printedPrice": "2,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-16",
+          "source": "24.16",
+          "name": "Tasse Kaffee (koffeinfrei)",
+          "role": "Same listing as p. 11 row 5",
+          "printedPrice": "2,90",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-6",
+      "name": "Cappuccino",
+      "slug": {
+        "_type": "slug",
+        "current": "cappuccino-11-6"
+      },
+      "source": "S. 11.6",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 90,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-6",
+          "label": "Portion",
+          "priceCents": 350
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-6",
+          "source": "11.6",
+          "name": "Cappuccino",
+          "role": "Product",
+          "printedPrice": "3,50",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-14",
+          "source": "24.14",
+          "name": "Cappuccino ⁴",
+          "role": "Same listing as p. 11 row 6",
+          "printedPrice": "3,50",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-7",
+      "name": "Cappuccino mit Sahne",
+      "slug": {
+        "_type": "slug",
+        "current": "cappuccino-mit-sahne-11-7"
+      },
+      "source": "S. 11.7",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 91,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-7",
+          "label": "Portion",
+          "priceCents": 420
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-7",
+          "source": "11.7",
+          "name": "Cappuccino mit Sahne",
+          "role": "Product",
+          "printedPrice": "4,20",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-8",
+      "name": "Milchkaffee",
+      "slug": {
+        "_type": "slug",
+        "current": "milchkaffee-11-8"
+      },
+      "source": "S. 11.8",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 92,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-8",
+          "label": "Portion",
+          "priceCents": 390
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-8",
+          "source": "11.8",
+          "name": "Milchkaffee",
+          "role": "Product",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-17",
+          "source": "24.17",
+          "name": "Milchkaffee ⁴",
+          "role": "Same listing as p. 11 row 8",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-9",
+      "name": "Americano",
+      "slug": {
+        "_type": "slug",
+        "current": "americano-11-9"
+      },
+      "source": "S. 11.9",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 93,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-9",
+          "label": "Portion",
+          "priceCents": 420
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-9",
+          "source": "11.9",
+          "name": "Americano",
+          "role": "Product",
+          "printedPrice": "4,20",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-10",
+      "name": "Latte Macchiato",
+      "slug": {
+        "_type": "slug",
+        "current": "latte-macchiato-11-10"
+      },
+      "source": "S. 11.10",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 94,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-10",
+          "label": "Portion",
+          "priceCents": 390
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-10",
+          "source": "11.10",
+          "name": "Latte Macchiato",
+          "role": "Product",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-18",
+          "source": "24.18",
+          "name": "Latte Macchiato ⁴",
+          "role": "Same listing as p. 11 row 10",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-11",
+      "name": "Latte + Topping",
+      "slug": {
+        "_type": "slug",
+        "current": "latte-topping-11-11"
+      },
+      "source": "S. 11.11",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 95,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-11",
+          "label": "Portion",
+          "priceCents": 470
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-11",
+          "source": "11.11",
+          "name": "Latte + Topping",
+          "role": "Product",
+          "printedPrice": "4,70",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-19",
+          "source": "24.19",
+          "name": "Latte Macchiato ⁴ mit verschiedenen Toppings",
+          "role": "Same listing as p. 11 row 11",
+          "printedPrice": "4,70",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-12",
+      "name": "Heiße Schokolade",
+      "slug": {
+        "_type": "slug",
+        "current": "heisse-schokolade-11-12"
+      },
+      "source": "S. 11.12",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 96,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-12",
+          "label": "Portion",
+          "priceCents": 390
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-12",
+          "source": "11.12",
+          "name": "Heiße Schokolade",
+          "role": "Product",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-20",
+          "source": "24.20",
+          "name": "Tasse heiße Schokolade",
+          "role": "Same listing as p. 11 row 12",
+          "printedPrice": "3,90",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-13",
+      "name": "Heißeschoko. mit Sahne",
+      "slug": {
+        "_type": "slug",
+        "current": "heisseschoko-mit-sahne-11-13"
+      },
+      "source": "S. 11.13",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 97,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-13",
+          "label": "Portion",
+          "priceCents": 450
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-13",
+          "source": "11.13",
+          "name": "Heißeschoko. mit Sahne",
+          "role": "Product",
+          "printedPrice": "4,50",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-21",
+          "source": "24.21",
+          "name": "Tasse heiße Schokolade mit Sahne",
+          "role": "Same listing as p. 11 row 13",
+          "printedPrice": "4,50",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-11-14",
+      "name": "Tee",
+      "slug": {
+        "_type": "slug",
+        "current": "tee-11-14"
+      },
+      "source": "S. 11.14",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-heissgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 98,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r11-14",
+          "label": "Portion",
+          "priceCents": 280
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r11-14",
+          "source": "11.14",
+          "name": "Tee",
+          "role": "Product",
+          "printedPrice": "2,80",
+          "sourceNote": "—"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-22",
+          "source": "24.22",
+          "name": "Glas Tee, verschiedene Sorten",
+          "role": "Same listing as p. 11 row 14",
+          "printedPrice": "2,80",
+          "sourceNote": "—"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-23",
+      "name": "Cola",
+      "slug": {
+        "_type": "slug",
+        "current": "cola-24-23"
+      },
+      "source": "S. 24.23",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 99,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-23",
+          "label": "0,2 l",
+          "priceCents": 300
+        },
+        {
+          "_type": "object",
+          "_key": "r24-24",
+          "label": "0,3 l",
+          "priceCents": 390
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-23",
+          "source": "24.23",
+          "name": "Cola ¹˒⁴",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-24",
+          "source": "24.24",
+          "name": "Große Cola ¹˒⁴",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,90",
+          "sourceNote": "0,3 l"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-25",
+      "name": "Cola light",
+      "slug": {
+        "_type": "slug",
+        "current": "cola-light-24-25"
+      },
+      "source": "S. 24.25",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 100,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-25",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-25",
+          "source": "24.25",
+          "name": "Cola light ¹˒⁴˒⁷",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-26",
+          "source": "24.26",
+          "name": "Cola light ¹˒⁴˒⁷ (groß)",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Size and price blank"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-27",
+      "name": "Limonade",
+      "slug": {
+        "_type": "slug",
+        "current": "limonade-24-27"
+      },
+      "source": "S. 24.27",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 101,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-27",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-27",
+          "source": "24.27",
+          "name": "Limonade",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-28",
+          "source": "24.28",
+          "name": "Limonade (groß)",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Size and price blank"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-29",
+      "name": "Mineralwasser",
+      "slug": {
+        "_type": "slug",
+        "current": "mineralwasser-24-29"
+      },
+      "source": "S. 24.29",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 102,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-29",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-29",
+          "source": "24.29",
+          "name": "Mineralwasser",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-30",
+          "source": "24.30",
+          "name": "Mineralwasser (groß)",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Size and price blank"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-31",
+      "name": "Zitronenlimonade",
+      "slug": {
+        "_type": "slug",
+        "current": "zitronenlimonade-24-31"
+      },
+      "source": "S. 24.31",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 103,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-31",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-31",
+          "source": "24.31",
+          "name": "Zitronenlimonade",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-32",
+          "source": "24.32",
+          "name": "Zitronenlimonade (groß)",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Size and price blank"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-33",
+      "name": "Spezi",
+      "slug": {
+        "_type": "slug",
+        "current": "spezi-24-33"
+      },
+      "source": "S. 24.33",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 104,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-33",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-33",
+          "source": "24.33",
+          "name": "Spezi ¹˒⁴˒⁶",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-34",
+          "source": "24.34",
+          "name": "Spezi ¹˒⁴˒⁶ (groß)",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Size and price blank"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-35",
+      "name": "Apfelschorle",
+      "slug": {
+        "_type": "slug",
+        "current": "apfelschorle-24-35"
+      },
+      "source": "S. 24.35",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 105,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-35",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-35",
+          "source": "24.35",
+          "name": "Apfelschorle",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        },
+        {
+          "_type": "object",
+          "_key": "r24-36",
+          "source": "24.36",
+          "name": "Apfelschorle (groß)",
+          "role": "Drink · printed variant · price pending",
+          "printedPrice": "?",
+          "sourceNote": "Size and price blank"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-37",
+      "name": "Apfelsaft",
+      "slug": {
+        "_type": "slug",
+        "current": "apfelsaft-24-37"
+      },
+      "source": "S. 24.37",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 106,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-37",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-37",
+          "source": "24.37",
+          "name": "Apfelsaft",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        }
+      ]
+    }
+  },
+  {
+    "document": {
+      "_type": "menuProduct",
+      "_id": "drafts.bonn-v1-item-24-38",
+      "name": "frisch gepresster Orangensaft",
+      "slug": {
+        "_type": "slug",
+        "current": "frisch-gepresster-orangensaft-24-38"
+      },
+      "source": "S. 24.38",
+      "primaryCollection": {
+        "_type": "reference",
+        "_ref": "bonn-v1-collection-erfrischungsgetranke",
+        "_weak": true,
+        "_strengthenOnPublish": {
+          "type": "menuCollection"
+        }
+      },
+      "position": 107,
+      "available": false,
+      "variants": [
+        {
+          "_type": "object",
+          "_key": "r24-38",
+          "label": "0,2 l",
+          "priceCents": 300
+        }
+      ],
+      "menuEntries": [
+        {
+          "_type": "object",
+          "_key": "r24-38",
+          "source": "24.38",
+          "name": "frisch gepresster Orangensaft",
+          "role": "Drink · printed variant",
+          "printedPrice": "3,00",
+          "sourceNote": "0,2 l"
+        }
+      ]
+    },
+    "imageFile": "bonn-24-38-264.webp"
+  }
+]

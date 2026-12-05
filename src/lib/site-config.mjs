@@ -3,6 +3,7 @@ import "server-only";
 const configuredUrl = process.env.SITE_URL?.trim();
 const indexingRequested = process.env.SITE_INDEXABLE === "true";
 export const menuDraftPreview = process.env.VERCEL_ENV !== "production" && Boolean(process.env.SANITY_MENU_PREVIEW_TOKEN);
+export const bonnPreview = menuDraftPreview && process.env.BONN_MENU_PREVIEW === "true";
 export const siteIndexable = indexingRequested && !menuDraftPreview && process.env.VERCEL_ENV !== "preview";
 
 function readSiteUrl() {

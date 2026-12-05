@@ -69,4 +69,40 @@
 .collectionPage{clip-path:inset(0 -100vmax)}
 .collectionSection{background:#e6edda;box-shadow:0 0 0 100vmax #e6edda;clip-path:inset(0 -100vmax -100vmax);padding-block:36px 60px;min-height:calc(100svh - 210px)}
 .collectionSection > h1{margin:0 0 28px}
+
+:global(body[data-bonn-preview]) .collectionPhoto {
+  --photo-tint: #f5ccd1;
+  --photo-rim: #d58f9a;
+  position: relative;
+  isolation: isolate;
+}
+
+:global(body[data-bonn-preview]) .cards a:nth-child(4n + 2) .collectionPhoto {
+  --photo-tint: #ffe3a8;
+  --photo-rim: #d4a354;
+}
+:global(body[data-bonn-preview]) .cards a:nth-child(4n + 3) .collectionPhoto {
+  --photo-tint: #dce9b7;
+  --photo-rim: #a1b573;
+}
+:global(body[data-bonn-preview]) .cards a:nth-child(4n + 4) .collectionPhoto {
+  --photo-tint: #ecd8ef;
+  --photo-rim: #ba93c2;
+}
+
+:global(body[data-bonn-preview]) .collectionPhoto::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 7% 5% 9%;
+  border: 1px solid var(--photo-rim);
+  border-radius: 48% 48% 26% 26% / 40% 40% 24% 24%;
+  background:
+    radial-gradient(circle, rgb(255 255 255 / 58%) 1px, transparent 2px) 0 0 / 14px 14px,
+    radial-gradient(ellipse at 50% 36%, #fff5e6, var(--photo-tint) 76%);
+  box-shadow: 0 5px 0 var(--photo-rim);
+}
 .productPage .detail{margin-top:0}
+
+:global(body[data-bonn-preview]) .menu img,
+:global(body[data-bonn-preview]) .relatedPhoto:not([data-photo-tone]) { background: transparent; object-fit: contain; }

@@ -1,0 +1,1736 @@
+[
+  {
+    "source": "1.1",
+    "collection": "Waffeln",
+    "name": "KING WAFFEL",
+    "role": "Product · featured",
+    "assetId": "bonn-1-1",
+    "files": {
+      "168": "bonn-1-1-168.webp",
+      "264": "bonn-1-1-264.webp",
+      "528": "bonn-1-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "2.1",
+    "collection": "Waffeln",
+    "name": "ATOM WAFFEL",
+    "role": "Product · featured",
+    "assetId": "bonn-2-1",
+    "files": {
+      "168": "bonn-2-1-168.webp",
+      "264": "bonn-2-1-264.webp",
+      "528": "bonn-2-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "4.1",
+    "collection": "Waffeln",
+    "name": "BANANA SPLIT WAFFEL",
+    "role": "Product · featured",
+    "assetId": "bonn-4-1",
+    "files": {
+      "168": "bonn-4-1-168.webp",
+      "264": "bonn-4-1-264.webp",
+      "528": "bonn-4-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "6.1",
+    "collection": "Waffeln",
+    "name": "EIS WAFFEL",
+    "role": "Product · featured",
+    "assetId": "bonn-6-1",
+    "files": {
+      "168": "bonn-6-1-168.webp",
+      "264": "bonn-6-1-264.webp",
+      "528": "bonn-6-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "7.1",
+    "collection": "Waffeln",
+    "name": "BELGIUM WAFFEL",
+    "role": "Product · featured",
+    "assetId": "bonn-7-1",
+    "files": {
+      "168": "bonn-7-1-168.webp",
+      "264": "bonn-7-1-264.webp",
+      "528": "bonn-7-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "12.1",
+    "collection": "Waffeln",
+    "name": "Bubble Erdbeer",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-12-1",
+    "files": {
+      "168": "bonn-12-1-168.webp",
+      "264": "bonn-12-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "12.2",
+    "collection": "Waffeln",
+    "name": "Bubble Schoko",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-12-2",
+    "files": {
+      "168": "bonn-12-2-168.webp",
+      "264": "bonn-12-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "12.3",
+    "collection": "Waffeln",
+    "name": "Bubble Frucht",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-12-3",
+    "files": {
+      "168": "bonn-12-3-168.webp",
+      "264": "bonn-12-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "13.1",
+    "collection": "Waffeln",
+    "name": "Bubble Oreo",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-13-1",
+    "files": {
+      "168": "bonn-13-1-168.webp",
+      "264": "bonn-13-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "13.2",
+    "collection": "Waffeln",
+    "name": "Kinder Riegel",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-13-2",
+    "files": {
+      "168": "bonn-13-2-168.webp",
+      "264": "bonn-13-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "13.3",
+    "collection": "Waffeln",
+    "name": "Bubble Lotus",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-13-3",
+    "files": {
+      "168": "bonn-13-3-168.webp",
+      "264": "bonn-13-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "14.1",
+    "collection": "Waffeln",
+    "name": "Bubble Toffifee",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-14-1",
+    "files": {
+      "168": "bonn-14-1-168.webp",
+      "264": "bonn-14-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "14.2",
+    "collection": "Waffeln",
+    "name": "Bubble Giotto",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-14-2",
+    "files": {
+      "168": "bonn-14-2-168.webp",
+      "264": "bonn-14-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "14.3",
+    "collection": "Waffeln",
+    "name": "Bubble Spaghetti Eis",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-14-3",
+    "files": {
+      "168": "bonn-14-3-168.webp",
+      "264": "bonn-14-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "15.1",
+    "collection": "Waffeln",
+    "name": "Bubble Kinder",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-15-1",
+    "files": {
+      "168": "bonn-15-1-168.webp",
+      "264": "bonn-15-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "15.2",
+    "collection": "Waffeln",
+    "name": "Bubble Krokant",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-15-2",
+    "files": {
+      "168": "bonn-15-2-168.webp",
+      "264": "bonn-15-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "15.3",
+    "collection": "Waffeln",
+    "name": "Bubble Nuss",
+    "role": "Product · Bubble Waffle",
+    "assetId": "bonn-15-3",
+    "files": {
+      "168": "bonn-15-3-168.webp",
+      "264": "bonn-15-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "16.1",
+    "collection": "Waffeln",
+    "name": "Kirschen",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-16-1",
+    "files": {
+      "168": "bonn-16-1-168.webp",
+      "264": "bonn-16-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "16.2",
+    "collection": "Waffeln",
+    "name": "Früchte",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-16-2",
+    "files": {
+      "168": "bonn-16-2-168.webp",
+      "264": "bonn-16-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "16.3",
+    "collection": "Waffeln",
+    "name": "Amaretto",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-16-3",
+    "files": {
+      "168": "bonn-16-3-168.webp",
+      "264": "bonn-16-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "16.4",
+    "collection": "Waffeln",
+    "name": "Krokant",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-16-4",
+    "files": {
+      "168": "bonn-16-4-168.webp",
+      "264": "bonn-16-4-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "16.5",
+    "collection": "Waffeln",
+    "name": "Schoko",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-16-5",
+    "files": {
+      "168": "bonn-16-5-168.webp",
+      "264": "bonn-16-5-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "16.6",
+    "collection": "Waffeln",
+    "name": "Oreo",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-16-6",
+    "files": {
+      "168": "bonn-16-6-168.webp",
+      "264": "bonn-16-6-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "17.1",
+    "collection": "Waffeln",
+    "name": "Amarena",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-17-1",
+    "files": {
+      "168": "bonn-17-1-168.webp",
+      "264": "bonn-17-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "17.2",
+    "collection": "Waffeln",
+    "name": "Italia",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-17-2",
+    "files": {
+      "168": "bonn-17-2-168.webp",
+      "264": "bonn-17-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "17.3",
+    "collection": "Waffeln",
+    "name": "Banane",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-17-3",
+    "files": {
+      "168": "bonn-17-3-168.webp",
+      "264": "bonn-17-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "17.4",
+    "collection": "Waffeln",
+    "name": "Erdbeer",
+    "role": "Product · Classic Waffle",
+    "assetId": "bonn-17-4",
+    "files": {
+      "168": "bonn-17-4-168.webp",
+      "264": "bonn-17-4-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "3.1",
+    "collection": "Crêpes",
+    "name": "OREO CREPE",
+    "role": "Product",
+    "assetId": "bonn-3-1",
+    "files": {
+      "168": "bonn-3-1-168.webp",
+      "264": "bonn-3-1-264.webp",
+      "528": "bonn-3-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "18.1",
+    "collection": "Crêpes",
+    "name": "Crêpe Erdbeer",
+    "role": "Product",
+    "assetId": "bonn-18-1",
+    "files": {
+      "168": "bonn-18-1-168.webp",
+      "264": "bonn-18-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "18.2",
+    "collection": "Crêpes",
+    "name": "Crêpe Schoko",
+    "role": "Product",
+    "assetId": "bonn-18-2",
+    "files": {
+      "168": "bonn-18-2-168.webp",
+      "264": "bonn-18-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "18.3",
+    "collection": "Crêpes",
+    "name": "Crêpe Waldbeere",
+    "role": "Product",
+    "assetId": "bonn-18-3",
+    "files": {
+      "168": "bonn-18-3-168.webp",
+      "264": "bonn-18-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "18.4",
+    "collection": "Crêpes",
+    "name": "Crêpe Tutti Frutti",
+    "role": "Product",
+    "assetId": "bonn-18-4",
+    "files": {
+      "168": "bonn-18-4-168.webp",
+      "264": "bonn-18-4-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "19.1",
+    "collection": "Crêpes",
+    "name": "Crêpe Caramello",
+    "role": "Product",
+    "assetId": "bonn-19-1",
+    "files": {
+      "168": "bonn-19-1-168.webp",
+      "264": "bonn-19-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "19.2",
+    "collection": "Crêpes",
+    "name": "Crêpe Schoko-Banane",
+    "role": "Product",
+    "assetId": "bonn-19-2",
+    "files": {
+      "168": "bonn-19-2-168.webp",
+      "264": "bonn-19-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "19.3",
+    "collection": "Crêpes",
+    "name": "Crêpe Heiße Beeren",
+    "role": "Product",
+    "assetId": "bonn-19-3",
+    "files": {
+      "168": "bonn-19-3-168.webp",
+      "264": "bonn-19-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "19.4",
+    "collection": "Crêpes",
+    "name": "Crêpe mit Puderzucker & Zimt",
+    "role": "Product",
+    "assetId": "bonn-19-4",
+    "files": {
+      "168": "bonn-19-4-168.webp",
+      "264": "bonn-19-4-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "5.1",
+    "collection": "Mini Pancakes",
+    "name": "FRUITY MINI PANCAKE",
+    "role": "Product",
+    "assetId": "bonn-5-1",
+    "files": {
+      "168": "bonn-5-1-168.webp",
+      "264": "bonn-5-1-264.webp",
+      "528": "bonn-5-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "8.1",
+    "collection": "Mini Pancakes",
+    "name": "MINI PANCAKE",
+    "role": "Product",
+    "assetId": "bonn-8-1",
+    "files": {
+      "168": "bonn-8-1-168.webp",
+      "264": "bonn-8-1-264.webp",
+      "528": "bonn-8-1-528.webp"
+    },
+    "decision": "Original product layer; source framing retained."
+  },
+  {
+    "source": "9.1",
+    "collection": "Eissorten & Portionen",
+    "name": "Schokolade",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.2",
+    "collection": "Eissorten & Portionen",
+    "name": "Vanille",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.3",
+    "collection": "Eissorten & Portionen",
+    "name": "Stracciatella",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.4",
+    "collection": "Eissorten & Portionen",
+    "name": "Amarena",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.5",
+    "collection": "Eissorten & Portionen",
+    "name": "Haselnuss",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.6",
+    "collection": "Eissorten & Portionen",
+    "name": "Mokka",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.7",
+    "collection": "Eissorten & Portionen",
+    "name": "Beethoven",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.8",
+    "collection": "Eissorten & Portionen",
+    "name": "Pure Pistazie",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.9",
+    "collection": "Eissorten & Portionen",
+    "name": "Salty Caramel",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.10",
+    "collection": "Eissorten & Portionen",
+    "name": "Kirschstreusel",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.11",
+    "collection": "Eissorten & Portionen",
+    "name": "Erdbeer",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.12",
+    "collection": "Eissorten & Portionen",
+    "name": "Zitrone",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.13",
+    "collection": "Eissorten & Portionen",
+    "name": "Banane",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.14",
+    "collection": "Eissorten & Portionen",
+    "name": "Mango",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "9.15",
+    "collection": "Eissorten & Portionen",
+    "name": "Bitterschokolade",
+    "role": "Single scoop · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.1",
+    "collection": "Eissorten & Portionen",
+    "name": "Kleine Portion",
+    "role": "Portion · size",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.2",
+    "collection": "Eissorten & Portionen",
+    "name": "Mittlere Portion",
+    "role": "Portion · size",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.3",
+    "collection": "Eissorten & Portionen",
+    "name": "Große Portion",
+    "role": "Portion · size",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.4",
+    "collection": "Eissorten & Portionen",
+    "name": "Portion Sahne",
+    "role": "Portion · optional extra, scope pending",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.5",
+    "collection": "Eissorten & Portionen",
+    "name": "Portion Sauce",
+    "role": "Portion · optional extra, scope pending",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.6",
+    "collection": "Eissorten & Portionen",
+    "name": "Extra Streusel",
+    "role": "Portion · optional extra, scope pending",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.7",
+    "collection": "Eissorten & Portionen",
+    "name": "Extra Likör",
+    "role": "Portion · optional extra, scope pending · price pending",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.8",
+    "collection": "Eissorten & Portionen",
+    "name": "Extra Früchte",
+    "role": "Portion · optional extra, scope pending",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.9",
+    "collection": "Eissorten & Portionen",
+    "name": "Vanille",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.10",
+    "collection": "Eissorten & Portionen",
+    "name": "Schokolade",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.11",
+    "collection": "Eissorten & Portionen",
+    "name": "Amarena",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.12",
+    "collection": "Eissorten & Portionen",
+    "name": "Stracciatella",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.13",
+    "collection": "Eissorten & Portionen",
+    "name": "Haselnuss",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.14",
+    "collection": "Eissorten & Portionen",
+    "name": "Walnuss",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.15",
+    "collection": "Eissorten & Portionen",
+    "name": "Malaga",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.16",
+    "collection": "Eissorten & Portionen",
+    "name": "Mocca",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.17",
+    "collection": "Eissorten & Portionen",
+    "name": "Pistazie",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.18",
+    "collection": "Eissorten & Portionen",
+    "name": "Joghurt",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.19",
+    "collection": "Eissorten & Portionen",
+    "name": "Erdbeer",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.20",
+    "collection": "Eissorten & Portionen",
+    "name": "Himbeer",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.21",
+    "collection": "Eissorten & Portionen",
+    "name": "Zitrone",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.22",
+    "collection": "Eissorten & Portionen",
+    "name": "Heidelbeer",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.23",
+    "collection": "Eissorten & Portionen",
+    "name": "Ananas",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.24",
+    "collection": "Eissorten & Portionen",
+    "name": "Melone",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.25",
+    "collection": "Eissorten & Portionen",
+    "name": "Banane",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.26",
+    "collection": "Eissorten & Portionen",
+    "name": "Kiwi",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.27",
+    "collection": "Eissorten & Portionen",
+    "name": "Aprikose",
+    "role": "Portion · flavor",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "20.28",
+    "collection": "Kinderbecher",
+    "name": "Kinder Spaghetti Eis ¹",
+    "role": "Product",
+    "assetId": "bonn-20-28",
+    "files": {
+      "168": "bonn-20-28-168.webp",
+      "264": "bonn-20-28-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.29",
+    "collection": "Kinderbecher",
+    "name": "Magic Mouse ¹",
+    "role": "Product",
+    "assetId": "bonn-20-29",
+    "files": {
+      "168": "bonn-20-29-168.webp",
+      "264": "bonn-20-29-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.30",
+    "collection": "Kinderbecher",
+    "name": "Pinocchio Eis ¹",
+    "role": "Product",
+    "assetId": "bonn-20-30",
+    "files": {
+      "168": "bonn-20-30-168.webp",
+      "264": "bonn-20-30-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.31",
+    "collection": "Kinderbecher",
+    "name": "Schneemann ¹",
+    "role": "Product",
+    "assetId": "bonn-20-31",
+    "files": {
+      "168": "bonn-20-31-168.webp",
+      "264": "bonn-20-31-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.32",
+    "collection": "Eisbecher",
+    "name": "Amarenabecher ¹",
+    "role": "Product",
+    "assetId": "bonn-20-32",
+    "files": {
+      "168": "bonn-20-32-168.webp",
+      "264": "bonn-20-32-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.33",
+    "collection": "Eisbecher",
+    "name": "Fruchtbecher",
+    "role": "Product",
+    "assetId": "bonn-20-33",
+    "files": {
+      "168": "bonn-20-33-168.webp",
+      "264": "bonn-20-33-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.34",
+    "collection": "Eisbecher",
+    "name": "Kiwi Becher ¹",
+    "role": "Product",
+    "assetId": "bonn-20-34",
+    "files": {
+      "168": "bonn-20-34-168.webp",
+      "264": "bonn-20-34-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "20.35",
+    "collection": "Eisbecher",
+    "name": "Bananensplit",
+    "role": "Product",
+    "assetId": "bonn-20-35",
+    "files": {
+      "168": "bonn-20-35-168.webp",
+      "264": "bonn-20-35-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.1",
+    "collection": "Eisbecher",
+    "name": "Coppa Italia ¹",
+    "role": "Product",
+    "assetId": "bonn-21-1",
+    "files": {
+      "168": "bonn-21-1-168.webp",
+      "264": "bonn-21-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.2",
+    "collection": "Eisbecher",
+    "name": "Erdbeer Becher",
+    "role": "Product",
+    "assetId": "bonn-21-2",
+    "files": {
+      "168": "bonn-21-2-168.webp",
+      "264": "bonn-21-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.6",
+    "collection": "Eisbecher",
+    "name": "Erdbeer-Bananen Becher",
+    "role": "Product",
+    "assetId": "bonn-21-6",
+    "files": {
+      "168": "bonn-21-6-168.webp",
+      "264": "bonn-21-6-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.7",
+    "collection": "Eisbecher",
+    "name": "Erdbeer-Schoko Becher",
+    "role": "Product",
+    "assetId": "bonn-21-7",
+    "files": {
+      "168": "bonn-21-7-168.webp",
+      "264": "bonn-21-7-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.1",
+    "collection": "Eisbecher",
+    "name": "Nuss Becher",
+    "role": "Product",
+    "assetId": "bonn-22-1",
+    "files": {
+      "168": "bonn-22-1-168.webp",
+      "264": "bonn-22-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.2",
+    "collection": "Eisbecher",
+    "name": "Schoko-Mint-Becher ¹˒²˒³",
+    "role": "Product",
+    "assetId": "bonn-22-2",
+    "files": {
+      "168": "bonn-22-2-168.webp",
+      "264": "bonn-22-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.3",
+    "collection": "Eisbecher",
+    "name": "Stracciatella Becher ³",
+    "role": "Product",
+    "assetId": "bonn-22-3",
+    "files": {
+      "168": "bonn-22-3-168.webp",
+      "264": "bonn-22-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.4",
+    "collection": "Eisbecher",
+    "name": "Hawaii Becher ¹",
+    "role": "Product",
+    "assetId": "bonn-22-4",
+    "files": {
+      "168": "bonn-22-4-168.webp",
+      "264": "bonn-22-4-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.5",
+    "collection": "Eisbecher",
+    "name": "Krokant Becher ¹˒⁵",
+    "role": "Product",
+    "assetId": "bonn-22-5",
+    "files": {
+      "168": "bonn-22-5-168.webp",
+      "264": "bonn-22-5-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.6",
+    "collection": "Eisbecher",
+    "name": "Schoko Becher ¹",
+    "role": "Product",
+    "assetId": "bonn-22-6",
+    "files": {
+      "168": "bonn-22-6-168.webp",
+      "264": "bonn-22-6-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.7",
+    "collection": "Eisbecher",
+    "name": "Malaga Becher ⁵",
+    "role": "Product",
+    "assetId": "bonn-22-7",
+    "files": {
+      "168": "bonn-22-7-168.webp",
+      "264": "bonn-22-7-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.8",
+    "collection": "Eisbecher",
+    "name": "Schwarzwald Becher ¹˒⁵",
+    "role": "Product",
+    "assetId": "bonn-22-8",
+    "files": {
+      "168": "bonn-22-8-168.webp",
+      "264": "bonn-22-8-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.9",
+    "collection": "Eisbecher",
+    "name": "Amaretto Becher ⁵",
+    "role": "Product",
+    "assetId": "bonn-22-9",
+    "files": {
+      "168": "bonn-22-9-168.webp",
+      "264": "bonn-22-9-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "22.10",
+    "collection": "Eisbecher",
+    "name": "Mocca Becher ⁴˒⁵",
+    "role": "Product",
+    "assetId": "bonn-22-10",
+    "files": {
+      "168": "bonn-22-10-168.webp",
+      "264": "bonn-22-10-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.5",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Erdbeer",
+    "role": "Product",
+    "assetId": "bonn-21-5",
+    "files": {
+      "168": "bonn-21-5-168.webp",
+      "264": "bonn-21-5-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.1",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Kiwi ¹",
+    "role": "Product",
+    "assetId": "bonn-23-1",
+    "files": {
+      "168": "bonn-23-1-168.webp",
+      "264": "bonn-23-1-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.2",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Amarena ¹",
+    "role": "Product",
+    "assetId": "bonn-23-2",
+    "files": {
+      "168": "bonn-23-2-168.webp",
+      "264": "bonn-23-2-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.3",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Spezial ¹",
+    "role": "Product",
+    "assetId": "bonn-23-3",
+    "files": {
+      "168": "bonn-23-3-168.webp",
+      "264": "bonn-23-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.4",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Himbeer ¹",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "23.5",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Sauerkirschen ¹",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "23.6",
+    "collection": "Joghurtbecher",
+    "name": "Aufpreis mit Sahne",
+    "role": "Optional cream · scope pending",
+    "assetId": null,
+    "decision": "Use a text option or portion selector. No individual photo supplied."
+  },
+  {
+    "source": "23.7",
+    "collection": "Joghurtbecher",
+    "name": "Joghurt Bonito",
+    "role": "Product",
+    "assetId": "bonn-23-7",
+    "files": {
+      "168": "bonn-23-7-168.webp",
+      "264": "bonn-23-7-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.8",
+    "collection": "Spaghetti Eis",
+    "name": "Spaghetti Eis ¹",
+    "role": "Product",
+    "assetId": "bonn-23-8",
+    "files": {
+      "168": "bonn-23-8-168.webp",
+      "264": "bonn-23-8-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.9",
+    "collection": "Spaghetti Eis",
+    "name": "Spaghetti Amarena ¹",
+    "role": "Product",
+    "assetId": "bonn-23-9",
+    "files": {
+      "168": "bonn-23-9-168.webp",
+      "264": "bonn-23-9-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.10",
+    "collection": "Spaghetti Eis",
+    "name": "Spaghetti Carbonara ¹˒⁵",
+    "role": "Product",
+    "assetId": "bonn-23-10",
+    "files": {
+      "168": "bonn-23-10-168.webp",
+      "264": "bonn-23-10-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "23.11",
+    "collection": "Spaghetti Eis",
+    "name": "Spaghetti Schoko ¹",
+    "role": "Product",
+    "assetId": "bonn-23-11",
+    "files": {
+      "168": "bonn-23-11-168.webp",
+      "264": "bonn-23-11-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "10.1",
+    "collection": "Eisgetränke",
+    "name": "Eisschokolade gross",
+    "role": "Drink · large size",
+    "assetId": "bonn-10-1",
+    "files": {
+      "168": "bonn-10-1-168.webp",
+      "264": "bonn-10-1-264.webp",
+      "528": "bonn-10-1-528.webp"
+    },
+    "decision": "Individual glass from the page 10 group."
+  },
+  {
+    "source": "10.2",
+    "collection": "Eisgetränke",
+    "name": "Milchshake gross",
+    "role": "Drink · large size",
+    "assetId": "bonn-10-2",
+    "files": {
+      "168": "bonn-10-2-168.webp",
+      "264": "bonn-10-2-264.webp",
+      "528": "bonn-10-2-528.webp"
+    },
+    "decision": "Individual glass from the page 10 group. Shake represents the drink family."
+  },
+  {
+    "source": "10.3",
+    "collection": "Eisgetränke",
+    "name": "Eiskaffee gross",
+    "role": "Drink · large size",
+    "assetId": "bonn-10-3",
+    "files": {
+      "168": "bonn-10-3-168.webp",
+      "264": "bonn-10-3-264.webp",
+      "528": "bonn-10-3-528.webp"
+    },
+    "decision": "Individual glass from the page 10 group."
+  },
+  {
+    "source": "21.3",
+    "collection": "Eisgetränke",
+    "name": "Erdbeer Prosecco ²",
+    "role": "Product · sold out",
+    "assetId": "bonn-21-3",
+    "files": {
+      "168": "bonn-21-3-168.webp",
+      "264": "bonn-21-3-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.4",
+    "collection": "Eisgetränke",
+    "name": "Erdbeer-Orangensaft",
+    "role": "Product",
+    "assetId": "bonn-21-4",
+    "files": {
+      "168": "bonn-21-4-168.webp",
+      "264": "bonn-21-4-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.8",
+    "collection": "Eisgetränke",
+    "name": "Erdbeer Frappé",
+    "role": "Product",
+    "assetId": "bonn-21-8",
+    "files": {
+      "168": "bonn-21-8-168.webp",
+      "264": "bonn-21-8-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "21.9",
+    "collection": "Eisgetränke",
+    "name": "Erdbeer Milch",
+    "role": "Product",
+    "assetId": "bonn-21-9",
+    "files": {
+      "168": "bonn-21-9-168.webp",
+      "264": "bonn-21-9-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "24.1",
+    "collection": "Eisgetränke",
+    "name": "Milchshake",
+    "role": "Drink · printed variant · compare p. 10 row 2",
+    "assetId": "bonn-10-2",
+    "files": {
+      "168": "bonn-10-2-168.webp",
+      "264": "bonn-10-2-264.webp",
+      "528": "bonn-10-2-528.webp"
+    },
+    "decision": "Representative family photo from 10.2; preserve printed variant information."
+  },
+  {
+    "source": "24.2",
+    "collection": "Eisgetränke",
+    "name": "Milchshake mit Sahne",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Variant without an approved individual photo. Retain as a text option under its drink."
+  },
+  {
+    "source": "24.3",
+    "collection": "Eisgetränke",
+    "name": "Riesen Milchshake",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Variant without an approved individual photo. Retain as a text option under its drink."
+  },
+  {
+    "source": "24.4",
+    "collection": "Eisgetränke",
+    "name": "Riesen Milchshake mit Sahne",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Variant without an approved individual photo. Retain as a text option under its drink."
+  },
+  {
+    "source": "24.5",
+    "collection": "Eisgetränke",
+    "name": "Flipper",
+    "role": "Product",
+    "assetId": "bonn-24-5",
+    "files": {
+      "168": "bonn-24-5-168.webp",
+      "264": "bonn-24-5-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "24.6",
+    "collection": "Eisgetränke",
+    "name": "Fragosolo",
+    "role": "Product",
+    "assetId": "bonn-24-6",
+    "files": {
+      "168": "bonn-24-6-168.webp",
+      "264": "bonn-24-6-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "24.7",
+    "collection": "Eisgetränke",
+    "name": "Prosecco Zitrone ²",
+    "role": "Product · sold out",
+    "assetId": "bonn-24-7",
+    "files": {
+      "168": "bonn-24-7-168.webp",
+      "264": "bonn-24-7-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "24.8",
+    "collection": "Eisgetränke",
+    "name": "Prosecco Orange ²",
+    "role": "Product · sold out",
+    "assetId": "bonn-24-8",
+    "files": {
+      "168": "bonn-24-8-168.webp",
+      "264": "bonn-24-8-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  },
+  {
+    "source": "24.9",
+    "collection": "Eisgetränke",
+    "name": "Eiskaffee, klein ⁴",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Variant without an approved individual photo. Retain as a text option under its drink."
+  },
+  {
+    "source": "24.10",
+    "collection": "Eisgetränke",
+    "name": "Eiskaffee, groß ⁴",
+    "role": "Same large size as p. 10",
+    "assetId": "bonn-10-3",
+    "files": {
+      "168": "bonn-10-3-168.webp",
+      "264": "bonn-10-3-264.webp",
+      "528": "bonn-10-3-528.webp"
+    },
+    "decision": "Representative family photo from 10.3; preserve printed variant information."
+  },
+  {
+    "source": "24.11",
+    "collection": "Eisgetränke",
+    "name": "Eisschokolade, klein",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Variant without an approved individual photo. Retain as a text option under its drink."
+  },
+  {
+    "source": "24.12",
+    "collection": "Eisgetränke",
+    "name": "Eisschokolade, groß",
+    "role": "Same large size as p. 10",
+    "assetId": "bonn-10-1",
+    "files": {
+      "168": "bonn-10-1-168.webp",
+      "264": "bonn-10-1-264.webp",
+      "528": "bonn-10-1-528.webp"
+    },
+    "decision": "Representative family photo from 10.1; preserve printed variant information."
+  },
+  {
+    "source": "11.1",
+    "collection": "Heißgetränke",
+    "name": "Espresso",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.2",
+    "collection": "Heißgetränke",
+    "name": "Espresso Macchiato",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.3",
+    "collection": "Heißgetränke",
+    "name": "Doppelten Espresso",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.4",
+    "collection": "Heißgetränke",
+    "name": "Kaffee",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.5",
+    "collection": "Heißgetränke",
+    "name": "Kaffee koffeinfrei",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.6",
+    "collection": "Heißgetränke",
+    "name": "Cappuccino",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.7",
+    "collection": "Heißgetränke",
+    "name": "Cappuccino mit Sahne",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.8",
+    "collection": "Heißgetränke",
+    "name": "Milchkaffee",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.9",
+    "collection": "Heißgetränke",
+    "name": "Americano",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.10",
+    "collection": "Heißgetränke",
+    "name": "Latte Macchiato",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.11",
+    "collection": "Heißgetränke",
+    "name": "Latte + Topping",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.12",
+    "collection": "Heißgetränke",
+    "name": "Heiße Schokolade",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.13",
+    "collection": "Heißgetränke",
+    "name": "Heißeschoko. mit Sahne",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "11.14",
+    "collection": "Heißgetränke",
+    "name": "Tee",
+    "role": "Product",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.13",
+    "collection": "Heißgetränke",
+    "name": "Espresso ⁴",
+    "role": "Same listing as p. 11 row 1",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.14",
+    "collection": "Heißgetränke",
+    "name": "Cappuccino ⁴",
+    "role": "Same listing as p. 11 row 6",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.15",
+    "collection": "Heißgetränke",
+    "name": "Tasse Kaffee ⁴",
+    "role": "Same listing as p. 11 row 4",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.16",
+    "collection": "Heißgetränke",
+    "name": "Tasse Kaffee (koffeinfrei)",
+    "role": "Same listing as p. 11 row 5",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.17",
+    "collection": "Heißgetränke",
+    "name": "Milchkaffee ⁴",
+    "role": "Same listing as p. 11 row 8",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.18",
+    "collection": "Heißgetränke",
+    "name": "Latte Macchiato ⁴",
+    "role": "Same listing as p. 11 row 10",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.19",
+    "collection": "Heißgetränke",
+    "name": "Latte Macchiato ⁴ mit verschiedenen Toppings",
+    "role": "Same listing as p. 11 row 11",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.20",
+    "collection": "Heißgetränke",
+    "name": "Tasse heiße Schokolade",
+    "role": "Same listing as p. 11 row 12",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.21",
+    "collection": "Heißgetränke",
+    "name": "Tasse heiße Schokolade mit Sahne",
+    "role": "Same listing as p. 11 row 13",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.22",
+    "collection": "Heißgetränke",
+    "name": "Glas Tee, verschiedene Sorten",
+    "role": "Same listing as p. 11 row 14",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.23",
+    "collection": "Erfrischungsgetränke",
+    "name": "Cola ¹˒⁴",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.24",
+    "collection": "Erfrischungsgetränke",
+    "name": "Große Cola ¹˒⁴",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.25",
+    "collection": "Erfrischungsgetränke",
+    "name": "Cola light ¹˒⁴˒⁷",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.26",
+    "collection": "Erfrischungsgetränke",
+    "name": "Cola light ¹˒⁴˒⁷ (groß)",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.27",
+    "collection": "Erfrischungsgetränke",
+    "name": "Limonade",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.28",
+    "collection": "Erfrischungsgetränke",
+    "name": "Limonade (groß)",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.29",
+    "collection": "Erfrischungsgetränke",
+    "name": "Mineralwasser",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.30",
+    "collection": "Erfrischungsgetränke",
+    "name": "Mineralwasser (groß)",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.31",
+    "collection": "Erfrischungsgetränke",
+    "name": "Zitronenlimonade",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.32",
+    "collection": "Erfrischungsgetränke",
+    "name": "Zitronenlimonade (groß)",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.33",
+    "collection": "Erfrischungsgetränke",
+    "name": "Spezi ¹˒⁴˒⁶",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.34",
+    "collection": "Erfrischungsgetränke",
+    "name": "Spezi ¹˒⁴˒⁶ (groß)",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.35",
+    "collection": "Erfrischungsgetränke",
+    "name": "Apfelschorle",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.36",
+    "collection": "Erfrischungsgetränke",
+    "name": "Apfelschorle (groß)",
+    "role": "Drink · printed variant · price pending",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.37",
+    "collection": "Erfrischungsgetränke",
+    "name": "Apfelsaft",
+    "role": "Drink · printed variant",
+    "assetId": null,
+    "decision": "Request individual photo or display as a text listing."
+  },
+  {
+    "source": "24.38",
+    "collection": "Erfrischungsgetränke",
+    "name": "frisch gepresster Orangensaft",
+    "role": "Drink · printed variant",
+    "assetId": "bonn-24-38",
+    "files": {
+      "168": "bonn-24-38-168.webp",
+      "264": "bonn-24-38-264.webp"
+    },
+    "decision": "Printed close-up; request clean original for detail."
+  }
+]

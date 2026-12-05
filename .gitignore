@@ -16,6 +16,7 @@
 # next.js
 /.next/
 /.next-baseline/
+/.next-bonn/
 /out/
 
 # production

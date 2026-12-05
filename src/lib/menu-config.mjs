@@ -4,10 +4,15 @@ export const menuRules = {
   productTaxBps: 1000, shippingTaxBps: 1000,
 };
 
-export function flavorCount(product, variant) {
+const singleScoopKeys = ["desserts-01", "desserts-02", "extras-01"];
+export const flavorSelectionKeys = [...singleScoopKeys, "drinks-02"];
+
+export function flavorCount(product, variant, option) {
   if (!variant) return 0;
+  if (product.key === "item-10-2" || (product.key.startsWith("item-") && option === "extra-scoop")) return 1;
+  if (product.key === "item-20-1") return {"r20-1":3,"r20-2":4,"r20-3":5}[variant._key] ?? 0;
   if (product.key === "drinks-02") return variant._key === "v1" ? 4 : 2;
-  return ["desserts-01", "desserts-02", "extras-01"].includes(product.key) ? 1 : 0;
+  return singleScoopKeys.includes(product.key) ? 1 : 0;
 }
 
 export function creamBonus(product) {
@@ -17,6 +22,32 @@ export function creamBonus(product) {
 
 export function previewAvailable(product) {
   return product.available || !product.note || product.note === "immer verfügbar";
+}
+
+export const menuCatalogKeyLimit = 20 * (1 + 4 + 8);
+
+export function isMenuCatalogKey(key) {
+  return typeof key === "string" && /^[a-z0-9_-]{1,96}$/i.test(key);
+}
+
+export function menuCatalogKeys(items) {
+  const keys = new Set();
+  for (const item of items) {
+    const selection = item?.selection;
+    if (!selection) continue;
+    if (isMenuCatalogKey(selection.product)) keys.add(selection.product);
+    if (!selection.product?.startsWith?.("item-") && Array.isArray(selection.flavors)) {
+      for (const key of selection.flavors.slice(0, 4)) {
+        if (isMenuCatalogKey(key)) keys.add(key);
+      }
+    }
+    if (Array.isArray(selection.extras)) {
+      for (const extra of selection.extras.slice(0, 8)) {
+        if (isMenuCatalogKey(extra?.group)) keys.add(extra.group);
+      }
+    }
+  }
+  return [...keys].sort();
 }
 
 export function resolveSelection(products, selection) {
@@ -35,8 +66,13 @@ export function resolveSelection(products, selection) {
     priceCents += option.priceCents;
   }
   const flavors = selection.flavors ?? [];
-  if (!Array.isArray(flavors) || flavors.length !== flavorCount(product, variant)) return null;
+  if (!Array.isArray(flavors) || flavors.length !== flavorCount(product, variant, selection.option)) return null;
   for (const key of flavors) {
+    if (product.key.startsWith("item-")) {
+      if (!(product.portionFlavors?.length ? product.portionFlavors : product.scoopFlavors)?.includes(key)) return null;
+      labels.push(key);
+      continue;
+    }
     const flavor = products.find(p => p.key === key && p.primary === "eissorten");
     if (!flavor || !previewAvailable(flavor)) return null;
     labels.push(flavor.name);

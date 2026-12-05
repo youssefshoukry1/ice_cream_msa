@@ -8,7 +8,7 @@ import order, {orderStatuses} from "./order.js";
 const catalog = {
   ...project,
   name: "loeffelwerk",
-  basePath: "/",
+  basePath: "/catalog",
   title: "Löffelwerk Studio",
   plugins: [structureTool({
     structure: S => S.list().title("Catalog").items([
@@ -48,4 +48,6 @@ const orders = {
   },
 };
 
-export default defineConfig(ordersDataset && ordersDataset !== project.dataset ? [catalog, orders] : catalog);
+export default defineConfig(ordersDataset && ordersDataset !== project.dataset
+  ? [catalog, orders]
+  : {...catalog, basePath: "/"});

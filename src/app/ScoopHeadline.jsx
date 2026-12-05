@@ -9,14 +9,19 @@ export default function ScoopHeadline() {
   useEffect(() => {
     const element = stage.current;
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
-    if (motion.matches || !window.IntersectionObserver) return;
+    if (!window.IntersectionObserver) return;
 
     let active = true;
+    const lastSpoon = element.lastElementChild.querySelector("[data-last-pass]");
     const observer = new IntersectionObserver(async ([entry]) => {
       if (!entry.isIntersecting) return;
       observer.disconnect();
+      const images = (motion.matches ? lastSpoon : element).querySelectorAll("img");
+      for (const image of images) image.src = image.dataset.src;
+      if (motion.matches) return;
+      motion.addEventListener("change", finish);
       try {
-        await Promise.all(Array.from(element.querySelectorAll("img"), image => image.decode()));
+        await Promise.all(Array.from(images, image => image.decode()));
         if (active) element.dataset.phase = "playing";
       } catch {
         finish();
@@ -29,15 +34,12 @@ export default function ScoopHeadline() {
       delete element.dataset.phase;
     }
 
-    element.dataset.phase = "waiting";
     observer.observe(element);
     // Only the last spoon's arrival completes the two-line sequence.
-    const lastSpoon = element.lastElementChild.querySelector("[data-last-pass]");
     lastSpoon.addEventListener("animationend", finishLast);
     function finishLast(event) {
       if (event.target === lastSpoon) finish();
     }
-    motion.addEventListener("change", finish);
     return () => {
       finish();
       lastSpoon.removeEventListener("animationend", finishLast);
@@ -51,11 +53,11 @@ export default function ScoopHeadline() {
         {["Zeit für eine", "Erdbeerpause."].map((text, index) => (
           <span key={text} className={styles.line}>
             <span className={styles.words}>{text}</span>
-            <img className={styles.ribbon} src={`/images/berry-ribbon-${index + 1}.webp`} alt="" />
+            <img className={styles.ribbon} data-src={`/images/berry-ribbon-${index + 1}.webp`} alt="" />
             <span className={styles.tool} aria-hidden="true" data-last-pass={index === 1 ? "" : undefined}>
               <span className={styles.utensil}>
-                <img src="/images/berry-spoon.webp" alt="" />
-                <img className={styles.ball} src="/images/berry-scoop.webp" alt="" />
+                <img data-src="/images/berry-spoon.webp" alt="" />
+                <img className={styles.ball} data-src="/images/berry-scoop.webp" alt="" />
               </span>
             </span>
           </span>

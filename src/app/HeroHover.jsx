@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 
 // A coarse velocity field carries the dye. Pressure projection lets a fast
 // stroke spread sideways and roll back into the wake as it dissipates.
-function makeFluid(canvas, width, height) {
+function makeFluid(canvas, width, height, tint) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return null;
   const cols = canvas.width = Math.min(220, Math.ceil(width / 5));
@@ -17,7 +17,6 @@ function makeFluid(canvas, width, height) {
   const divergence = field();
   let pressure = field(), scratch = field();
   const pixels = ctx.createImageData(cols, rows);
-  const pistachio = [171, 205, 126];
   const vanilla = [255, 242, 208];
 
   function inject(point, dx, dy) {
@@ -71,7 +70,7 @@ function makeFluid(canvas, width, height) {
         const density = sample(dye) * fade;
         nextDye[i] = density;
         for (let c = 0; c < 3; c++) {
-          pixels.data[i * 4 + c] = vanilla[c] + (pistachio[c] - vanilla[c]) * density;
+          pixels.data[i * 4 + c] = vanilla[c] + (tint[c] - vanilla[c]) * density;
         }
         pixels.data[i * 4 + 3] = 128 * density;
       }
@@ -82,7 +81,7 @@ function makeFluid(canvas, width, height) {
   return { inject, step };
 }
 
-export default function HeroHover() {
+export default function HeroHover({pineapple = false}) {
   const layer = useRef(null);
   useEffect(() => {
     const overlay = layer.current;
@@ -90,6 +89,7 @@ export default function HeroHover() {
     const header = document.querySelector("header");
     const canvas = overlay.querySelector("canvas");
     const sprite = overlay.querySelector("img");
+    const tint = pineapple ? [255, 195, 73] : [171, 205, 126];
     const media = matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
     let fluid, frame = 0, target, follower, previous, lastMove = 0, lastFrame = 0;
 
@@ -129,9 +129,9 @@ export default function HeroHover() {
       target = { x, y };
       lastMove = performance.now();
       if (!fluid) {
-        fluid = makeFluid(canvas, overlay.clientWidth, height);
+        fluid = makeFluid(canvas, overlay.clientWidth, height, tint);
         if (!fluid) return reset();
-        sprite.src ||= "/images/pistachio-spoon.webp";
+        sprite.src ||= pineapple ? "/images/pineapple-spoon.webp" : "/images/pistachio-spoon.webp";
         follower = { ...target };
         fluid.inject(target, 0, 0);
       }
@@ -157,6 +157,6 @@ export default function HeroHover() {
       media.removeEventListener("change", reset);
       reset();
     };
-  }, []);
+  }, [pineapple]);
   return <div ref={layer} className="hero-hover" hidden aria-hidden="true"><canvas/><img alt=""/></div>;
 }

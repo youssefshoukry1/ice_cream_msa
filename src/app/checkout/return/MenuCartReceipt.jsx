@@ -1,15 +1,18 @@
 "use client";
 import {useEffect} from "react";
+import {menuCartKey} from "../../../lib/menu-cart.mjs";
+import {useStoreCart} from "../../StoreCart";
 
 export default function MenuCartReceipt({attempt}) {
+  const {clearCart} = useStoreCart();
   useEffect(()=>{
     try {
       const saved=JSON.parse(sessionStorage.getItem("eistaxi-preview-attempt"));
-      if (saved?.id===attempt && localStorage.getItem("eistaxi-menu-preview-cart-v1")===saved.cart) {
-        localStorage.removeItem("eistaxi-menu-preview-cart-v1");
+      if (saved?.id===attempt && localStorage.getItem(menuCartKey)===saved.cart) {
+        clearCart();
         sessionStorage.removeItem("eistaxi-preview-attempt");
       }
     } catch {}
-  },[attempt]);
+  },[attempt,clearCart]);
   return null;
 }

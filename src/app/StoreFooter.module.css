@@ -1,0 +1,73 @@
+.columns {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr;
+  gap: clamp(24px, 5vw, 76px);
+  padding-block: clamp(32px, 5vw, 64px);
+}
+
+.brand {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+}
+
+.brand p,
+.domain {
+  margin: 0;
+  color: #efddce;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.heading {
+  margin: 0 0 8px;
+  font-size: clamp(20px, 2.3vw, 28px);
+  letter-spacing: -0.035em;
+}
+
+.help,
+.legal {
+  display: block;
+}
+
+.links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.email,
+.links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.email,
+.links a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.email {
+  color: #ffda52;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.legal {
+  border-top: 1px solid rgb(255 250 241 / 24%);
+  padding-block: 8px;
+}
+
+.legal .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(16px, 4vw, 36px);
+}
+
+@media (max-width: 650px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}

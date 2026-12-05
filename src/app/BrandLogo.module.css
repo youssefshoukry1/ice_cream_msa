@@ -1,0 +1,28 @@
+.link {
+  display: block;
+  flex: none;
+}
+
+.navbar {
+  width: clamp(60px, 6vw, 76px);
+  color: #ffda52;
+}
+
+.footer {
+  width: 84px;
+  color: var(--cream);
+}
+
+.badge {
+  display: block;
+  aspect-ratio: 1;
+  background-color: currentColor;
+  mask: url("/images/eistaxi-bonn-badge.png") center / contain no-repeat;
+}
+
+@media (forced-colors: active) {
+  .badge {
+    forced-color-adjust: none;
+    background-color: LinkText;
+  }
+}

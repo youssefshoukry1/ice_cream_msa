@@ -1,0 +1,1241 @@
+{
+  "project": {
+    "projectId": "aes6x3b4",
+    "dataset": "production"
+  },
+  "drafts": [
+    {
+      "_id": "drafts.bonn-v1-item-1-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4b42f72c4612e0906dcc4e756ad37892e7fb0e5d-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "king-waffel-1-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-10-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-fc37fe4695f1801e23765131c54fa0da8b66683f-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "eisschokolade-10-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-10-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-af5fc0bca86772e157415ca0414215f906ee1040-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "milchshake-10-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-10-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-664f061b4c1be87582679ede5dc571d8810ef733-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "eiskaffee-10-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-12-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-65ad12501871d1beb3d8fb2f55efff96d963ed00-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-erdbeer-12-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-12-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-ae807ec2071c8bab947d66eff94bf288ab7768b9-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-schoko-12-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-12-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-e4b408c0d8b711cf90280a1f76367fb117a64731-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-frucht-12-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-13-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-7b277ebf03c4d99786fb50fa49e45c5496bcd1e1-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-oreo-13-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-13-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-f90be40c5cfced88e1e1c8582cbc2d66675d86e2-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "kinder-riegel-13-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-13-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-f581326c191ff6c59977907ad87ca19a6e7ef110-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-lotus-13-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-14-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-075b8b4d33981b9a2e39cfb363f6a86e180e6bc9-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-toffifee-14-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-14-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-ec83213f5d2f1b7b0396f0dab28a2ca7d62f7d34-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-giotto-14-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-14-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-92baccffefc122f040c67d7bbadaf665f744501a-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-spaghetti-eis-14-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-15-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-9c699960281c136268e781061be5b910161b3e03-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-kinder-15-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-15-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-5fd745c9db8fa41d8833fba9ce31bddacf515761-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-krokant-15-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-15-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-c305fd942e40ece8c59250f57d5e568a58ddd400-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bubble-nuss-15-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-16-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-d46c4d83abb2f6658f96ee74f428d623f4f2fe30-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "kirschen-16-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-16-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-8d6108fe713e7de782c2b34a357f535a8bb23d2c-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "fruchte-16-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-16-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-3624c8ba6d30502da773cc3fe9666e5346d3aac1-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "amaretto-16-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-16-4",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-63d9416f430977efa073f80d5aece2d52351de53-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "krokant-16-4"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-16-5",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4eab37dc094cd76a6dc8114c811dd8463ba9c69b-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "schoko-16-5"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-16-6",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-f2f779b5feb0d1796aa48e5aeb029862c9515183-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "oreo-16-6"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-17-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-363c57b680b004cca045cb23392574193adeef1c-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "amarena-17-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-17-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-0f1d52487fc9e16113b378b90a291faa30ca8d60-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "italia-17-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-17-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-859370e57707fa23b327b8559455d388ae573497-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "banane-17-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-17-4",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-52c9bce47a0f37b0a2300576439cf47bd48119bc-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-17-4"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-18-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4d3cd6eb591c100bfa14762390fa3f0ae198d9b0-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-erdbeer-18-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-18-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-34f556e6163b0bde38d724dc3b752180fa5b09cd-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-schoko-18-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-18-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-9e7f8b890da6233a3b9624946c7965f04ca68fb8-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-waldbeere-18-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-18-4",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-fdb171a4c67b3f0bcc2b56fde3731a5c0b739664-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-tutti-frutti-18-4"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-19-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-d413a895143666173a6c55afd5aa4d081412f591-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-caramello-19-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-19-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-7c79fa7e454ed9217921c092a1c4003ac6d46240-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-schoko-banane-19-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-19-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-2f12638ce9b42085e6066493aa73c28d8887450d-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-heisse-beeren-19-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-19-4",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-08137a60adac5dfc66ec36bcee92c5d1fde1c1a7-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "crepe-mit-puderzucker-zimt-19-4"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-2-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-80656fca47bd6e9570e600e3b7a61dfde2d8f04e-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "atom-waffel-2-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": null,
+      "slug": {
+        "_type": "slug",
+        "current": "eisportion-20-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-28",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-735700c5a143be55aa221ad592b21cf9d9681078-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "kinder-spaghetti-eis-20-28"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-29",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-55ba23d9ec3f0633e987c313f0c702fda15de8c6-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "magic-mouse-20-29"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-30",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-59cd7b2281b9c0e9cb8d6b08530c994c4c75a53d-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "pinocchio-eis-20-30"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-31",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-1634a7be4eb978cd126385c831b8133dc951f984-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "schneemann-20-31"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-32",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-6601d8cbbaa2d40e6fb0543447a580fe35bf7543-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "amarenabecher-20-32"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-33",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b6315ae9092abc8cee76b61434269a5f360187b6-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "fruchtbecher-20-33"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-34",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-66598bfc821bbd7fb94bfba2473006b5dcf57a49-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "kiwi-becher-20-34"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-20-35",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-9c458832ba095b2f764dcb4f79f9d5ead86c90cc-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "bananensplit-20-35"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-3e7426b715b2630a627f581ced0f71b095f2fdb0-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "coppa-italia-21-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-459f02dc68be4f9da531d72a9b9b19db815aa1df-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-becher-21-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-a98942277076d67e4b5a027cde9342fa3b8bf7ad-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-prosecco-21-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-4",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-17e116d0cc6ce6fd79a834e435fe1731125a0527-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-orangensaft-21-4"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-5",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-b1a99e231605e3b4a05d227b165290c7cf58b8da-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-erdbeer-21-5"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-6",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-8f6f7276c646748d36360d8e639e523e10ef2dd9-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-bananen-becher-21-6"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-7",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-fd5180f6cbe2650c6ecda67bd068cd88bab83e24-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-schoko-becher-21-7"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-8",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-a6762d5614f40b821f1f41bc57737b04f1f90e61-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-frappe-21-8"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-21-9",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-3491851b296c007e06ebb41187af3b19c3c83301-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "erdbeer-milch-21-9"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-ed23c545094c0764de78baf2e88db5cc3ee3d099-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "nuss-becher-22-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-10",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-613cdb3f19142b3720891e05ff59e1ee984c3b74-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "mocca-becher-22-10"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-ac95cd5bf778144f565d897d636a478a00069833-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "schoko-mint-becher-22-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-8f7832e8e2f38fe87ee4f6328b62743062ba77d2-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "stracciatella-becher-22-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-4",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-acb9375f1357cac1bb0a0b208f5f3ddc60851e35-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "hawaii-becher-22-4"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-5",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-066a569e98fdc455909a18a0a5b6052ac15a3a8a-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "krokant-becher-22-5"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-6",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-f9138be45bf07552f20d45a131e5d14aa5d6012a-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "schoko-becher-22-6"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-7",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-6d0fd631bfdbe684f9370d51c7d83f47c38303d9-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "malaga-becher-22-7"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-8",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-c80c65db44d1d3a4a071978842b3ecb43262bc51-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "schwarzwald-becher-22-8"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-22-9",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-7f8ba357dc84b76cd74f10a0153a65ce8ae5cffb-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "amaretto-becher-22-9"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-e2a85339253d012ca22c53a47d74a24d7f6a9166-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-kiwi-23-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-10",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-37b92019e514bed63b0bf00d9e7df52692632b98-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-carbonara-23-10"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-11",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-539caf85b4688595b9b849330b751e5103e4da50-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-schoko-23-11"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-2",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-47a02b04b26058b0e9ba23ce527395828d93b344-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-amarena-23-2"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-3",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-5054a1d7a511ec767031d1bdefa90ce37660a3bd-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-spezial-23-3"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-7",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-67f7c8996a81cb54cf56094989eb8c05b6a9e38a-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "joghurt-bonito-23-7"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-8",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-0e8b93a603c07095fc7a3e83104e8a615044578e-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-eis-23-8"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-23-9",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-e22bdafc3e52c6a1e845fa5a6b5f5b9cdf2e6d17-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "spaghetti-amarena-23-9"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-24-38",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-4a3f9c2f64019f92d9fc2fd1b5a807ee1bb6cfc3-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "frisch-gepresster-orangensaft-24-38"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-24-5",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-bddb49646fed8607e48478d5c85de862a32d379b-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "flipper-24-5"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-24-6",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-752f9a04dc36f1b5095e0362548383d47f582071-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "fragosolo-24-6"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-24-7",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-1e59f99e6c3a87a61076894edcd14d37826dd493-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "prosecco-zitrone-24-7"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-24-8",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-3a1baf647abe4e6f652ad458903df8697a3d0866-264x264-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "prosecco-orange-24-8"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-3-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-ad449af761d73c1c898f81b206c4aac7d8c3e81a-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "oreo-crepe-3-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-4-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-c29a57d834f11cbacc2165255251dc809ad834d7-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "banana-split-waffel-4-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-5-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-1f9029cc12b3b38db2350595f2c0c76b2d328a6c-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "fruity-mini-pancake-5-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-6-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-a055f81ce133cc1765c969a6f3977ccad0b7c203-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "eis-waffel-6-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-7-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-84a76963d98fc5d8454f162b46de38393578fe55-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "belgium-waffel-7-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-8-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": {
+        "_type": "image",
+        "asset": {
+          "_ref": "image-c134963265064bc88ddf29f0b8a56cc410244254-528x528-webp",
+          "_type": "reference"
+        }
+      },
+      "slug": {
+        "_type": "slug",
+        "current": "mini-pancake-8-1"
+      }
+    },
+    {
+      "_id": "drafts.bonn-v1-item-9-1",
+      "_rev": "CZA6sqUodyzmUDE7A9lhsL",
+      "image": null,
+      "slug": {
+        "_type": "slug",
+        "current": "eiskugel-9-1"
+      }
+    }
+  ]
+}

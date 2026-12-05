@@ -83,7 +83,7 @@ export async function createSandboxSession(stripe, quote, attemptId, origin) {
       total_cents: String(quote.totalCents),
     },
     success_url: `${origin}/checkout/return?session_id={CHECKOUT_SESSION_ID}`,
-    cancel_url: quote.menuPreview ? `${origin}/menue/warenkorb` : `${origin}/checkout/cancel`,
+    cancel_url: quote.menuPreview ? `${origin}/menue?cart=open` : `${origin}/checkout/cancel`,
   }, {idempotencyKey: `${sandboxFlow}:${attemptId}`});
 
   const shippingPending = !session.shipping_cost && session.amount_total === quote.subtotalCents;

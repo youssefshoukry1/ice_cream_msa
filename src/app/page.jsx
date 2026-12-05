@@ -1,21 +1,21 @@
-import HomeStorefront from "./HomeStorefront";
-import {previewEnabled, readMenu} from "../lib/menu-preview.mjs";
+import {readMenuHome} from "../lib/menu-data.mjs";
+import {homepageDescription, publicMetadata, storefrontStructuredData} from "../lib/storefront-seo.mjs";
 import MenuHome from "./MenuHome";
-import {flavors} from "../lib/catalog-flavors.mjs";
-import {getStorefrontProducts} from "../lib/products.mjs";
+import StoreFooter from "./StoreFooter";
 
-export const revalidate = 60;
+export const revalidate = 0;
+export const metadata = publicMetadata({
+  title: "EisTaxi Bonn | Eisbecher, Spaghettieis & mehr",
+  description: homepageDescription,
+  path: "/",
+});
 
 export default async function Home() {
-  if (previewEnabled()) {
-    const {products} = await readMenu();
-    return <MenuHome products={products}/>;
-  }
-  let products = {};
-  try {
-    products = await getStorefrontProducts(flavors.map(flavor => flavor.id), revalidate);
-  } catch (error) {
-    console.error("Sanity catalog request failed", error.statusCode ?? error.name);
-  }
-  return <HomeStorefront products={products} />;
+  const products = await readMenuHome();
+  const structuredData = storefrontStructuredData();
+  return <>
+    {structuredData && <script type="application/ld+json"
+      dangerouslySetInnerHTML={{__html: JSON.stringify(structuredData).replace(/</g, "\\u003c")}}/>}
+    <MenuHome products={products} footer={<StoreFooter/>}/>
+  </>;
 }
